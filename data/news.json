@@ -1,74 +1,229 @@
 {
-  "generated_at_utc": "2026-12-06T08:33:11.446241+00:00",
+  "generated_at_utc": "2026-12-07T09:27:02.821150+00:00",
   "categories": {
     "Tech": [
       {
-        "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-        "link": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-        "source": "",
-        "published": "Sat, 05 Dec 2026 20:22:40 +0000"
+        "title": "Tech giants agree to 10 rules for AI development after meeting with the King - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2cWVNQ3dKRmxHeUMyTWdkNjdlWnhUV2hEZ3NLNlEzZUNSUE9yNk54bU1XYXRFbGV4LS13UHlKMEZ5UGJfRTdIdGl4N1h6clBDaTRrWUpsZnQ3LTQ?oc=5",
+        "source": "BBC",
+        "published": "Fri, 04 Dec 2026 18:26:00 GMT"
       },
       {
-        "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-        "link": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-        "source": "",
-        "published": "Sat, 05 Dec 2026 18:51:03 +0000"
+        "title": "SoftBank Credit Risk Hits Highest Since 2009 on OpenAI Concerns - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdURuZ1Z6el9VejljbWxDR2lNTUpOLXpZUHZla1QxY25fYzhMdmVVOGFTN1RIaEJSMjJHZHFybERFZ19ia1VuQ194dTBhTGIxSl8xbWFJVG5PWFFmNmIwNkpqSDFFN0I3Zk94R0xlMVFKZXllbXAwV2xIb3dtQS0zTEc5X3hHRW9tU2w1YktHWEdLSDBXUURDR0hxQWIwVEhwelRiQi1zRUUwd1YzVFFN?oc=5",
+        "source": "Bloomberg.com",
+        "published": "Mon, 07 Dec 2026 01:50:00 GMT"
       },
       {
-        "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
-        "link": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
-        "source": "",
-        "published": "Sat, 05 Dec 2026 17:00:00 +0000"
+        "title": "As a bleak winter beckons, ingenuity and technology give Ukraine a rare win on the battlefield - CNN",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd2hydTJwS2NlZ1RFTDBhN29MQWNjZ1VlMUsxNVdGZFYwTUZSekUxSkpiWHNIZTZSaGxiUWFwbDBLX2YwcF9Gb2RDVENkTkx1OTBOb2phR1JxcHhua2J3MEV4V1g4eU0zRE9RR3NrNjBORWVLYk05N0xyVTJRamRsNnFEVkRMMHJ4?oc=5",
+        "source": "CNN",
+        "published": "Sat, 05 Dec 2026 05:00:16 GMT"
       },
       {
-        "title": "Jensen Huang does not recall",
-        "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-        "source": "",
-        "published": "Sat, 05 Dec 2026 16:45:11 +0000"
+        "title": "Jensen Huang in the Hot Seat - WSJ",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zMTZka3Npb1B5OFQ2QkExd2RJaW1YTVhkbjBHUHhUd2VjZl9SdUE2dHU4NFlIX3dlcmVRckJQeUdLQWtNZjk0WDZMTVFWVWVVdGFwLVJUcnQxVHF0OHRLU3I1VVlDLWpYdndmMXY2Zw?oc=5",
+        "source": "WSJ",
+        "published": "Sun, 06 Dec 2026 15:55:00 GMT"
       },
       {
-        "title": "Pebble’s $75 ring puts AI agents at your fingertips",
-        "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
-        "source": "",
-        "published": "Sat, 05 Dec 2026 16:15:00 +0000"
+        "title": "Accenture appoints Abhishek Mukherji to lead Global Center for Advanced AI - People Matters - HR News",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNX085T1RQSWQxdU9UWURFY2dnYW9lV1NlWUhDRFpMaV9UbDFBUG1lVlh4Y3NyY1NzcGdJajNaYkp0R2I4clhnazhVZmNLQWdmdlEtbHVDUjU2Qkh6NFF3SjBhNlJlTGhOSjMzU2FWQzZzeVg0Mk1yOG52WG5SMVJSaEVwTmlmajVsTG1qUVFjMW5FSzJYZG1Fb1pPZl96WTNzQmJpdnRNbU0zVjdjakJwVlNLRXVWUXdiNWlXaUdKNDFhTm8?oc=5",
+        "source": "People Matters - HR News",
+        "published": "Mon, 07 Dec 2026 04:12:37 GMT"
       }
     ],
     "Sports": [
       {
-        "title": "Chaos, confusion and a game that nearly didn't happen",
-        "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-        "source": "",
-        "published": "Sat, 05 Dec 2026 22:58:35 GMT"
+        "title": "No. 2 Utah completes 19-point comeback with 2 seconds to go to stay undefeated and win Big 12 title over No. 9 Texas Tech - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPQzNhTS1NMjFJM1pTeDZUT2t0ZURhMzFDTUlGWXNHRFIzZUxOR2F6elhfd21sZXRTS0RSem84eXloNG9tNGlNOVhTX2ZSQTZkcUItZzg5X1dQS1c0TTM3MmYyMGc3NWNiZ3ZUam5NNVJSSEFfYUJzUjBxckpfc1pkSm1UdU1qMGxWLXdHTFFicmlFRUFGWFhaZlV4LXpOR3laUHUweGJ2b0ZGanVTY18tMER5bnBudzFqRVp0ZUxScF9kZ3RlZGlIdl82SzBHWFV2MGdJdWZhUmFzZGVORkstNmFRM3lacjNFcUd2X1VNSDVvaHZJUlBlRDdKRUZzNTFKYmxibF9INHJpZWhfejhWVVdR?oc=5",
+        "source": "Yahoo Sports",
+        "published": "Sat, 05 Dec 2026 17:28:43 GMT"
       },
       {
-        "title": "Wiegman building England 2.0 as World Cup beckons",
-        "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-        "source": "",
-        "published": "Sat, 05 Dec 2026 19:31:15 GMT"
+        "title": "Rumesh Tharanga ends 2026 season with record performance at 50th National Sports Festival in Sri Lanka - www.olympics.com",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0wxSDhlSno1U0w0N0VYNHFvNnhOcDhQVG9tYmFHNjZMWXRDTEVjWXlCdmt4LXYzX3hNSEhjQlNQRWlFYmRZc1dINWRfX1FwY08tVHNTSXBKOFR2XzlucW4zRlhBWkNELVdWZkpUc0tzdE56RmFwcnB1MjBJTVl4Y1ZkWERydE5GSTlFaTczLXozZWpwOGdzaEJQbDJYS2JoTEdzandUbGEwTkR5b3c?oc=5",
+        "source": "www.olympics.com",
+        "published": "Mon, 07 Dec 2026 08:37:00 GMT"
       },
       {
-        "title": "The lowest-quality title race in years? Man City and Co stumble again",
-        "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-        "source": "",
-        "published": "Sat, 05 Dec 2026 23:50:16 GMT"
+        "title": "A punch machine, overnight trains & an unconventional fight week - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeFg1empybjZSME9Ta2tFQngyLUg1TzAyY3BTNVJZblhGSFBzcXFFSmRMOU15MnhBMDhVQlZnZjRxSFpHRXEwRXhfaUdYR2RDMEltTkJrWmx4TkQ4aUtYaXRVVXRLM0hmeXlFN3JseXJHQ245U2xfMUttZ1YzRUhXbFdMYWoxejlSSDhPQ2xKaWRHcm1kMi01a2I0eUhLOFpJZnRr?oc=5",
+        "source": "Yahoo Sports",
+        "published": "Mon, 07 Dec 2026 08:07:17 GMT"
       },
       {
-        "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
-        "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
-        "source": "",
-        "published": "Sat, 05 Dec 2026 18:09:12 GMT"
+        "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of chaos - Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa0xlOVFGbC1xQ1JHLUlSb25RLWlYcV9BMEpWRWZzc0xmM0p5cnF1U3NXc19yUVhNWTJwTjZ5d0phZlAtNW1RX0dib3ZqNjV1TXRYLTFoNk9sSDcxWVNNMm95U1RZYTRobERQUmpvNmlUc1ltaGJlN1ZEU0dzTXlCdHNzNGFsTGIxSkVBUlhuZ05wN1Q5S3N0NWg5aDY?oc=5",
+        "source": "Yahoo Sports",
+        "published": "Mon, 07 Dec 2026 08:45:56 GMT"
       },
       {
-        "title": "Niemann wins Australian Open as McIlroy struggles",
-        "link": "https://www.bbc.co.uk/sport/golf/articles/cxyvd9zp5eqyo?at_medium=RSS&at_campaign=rss",
-        "source": "",
-        "published": "Sun, 06 Dec 2026 07:17:20 GMT"
+        "title": "Union Minister for sports interacts with Nagaland youth icons at Kisama - Nagaland Post",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQV1p1TEtTemY0VnFnY1Z0WFVqd1VSaHhrQV9xMmNPR0dfT1ZrXzYtWnoxU05UOVpsN3Bkc2xySnUyQlctNmJXM1ZaeXh4YnVUUWFQdk1iX0lTREVHU1FhN0NqWEktMUNrNVlhT2lFN2s0X2FrOHN0azBGcndneHFVdmd3VFpvdDB3SDRURkVQT3pUQTF4Ym5PSlZRcHM3Zw?oc=5",
+        "source": "Nagaland Post",
+        "published": "Mon, 07 Dec 2026 06:03:22 GMT"
       }
     ],
-    "Finance": [],
-    "World Politics": [],
-    "India": [],
-    "Andhra Pradesh (English)": [],
-    "Andhra Pradesh (Telugu)": []
+    "Finance": [
+      {
+        "title": "US stock markets to launch overnight trading late Sunday - ABC News - Breaking News, Latest News and Videos",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMXgxSmtaaVZCbXVCd0REX0hlbGdfbVNWRTdqR1BMV1FHeVRlU0VBSG5ibFlRZUVJNFJMWjN6RzByaEZPcDJsZU9kSDhwX00tWGY4V2tQcVBtMFlXMEVUMU5LVDdIeU5teU5TeWdwbGhmNjFNSEdtX3IxUWFnbkJZMUxDaGtpZHVsMXZlUlpLUm5LRG1nWXM5R0hram9NaW9ONVd6RdIBqgFBVV95cUxPSzVaWXlsZU1KcERabkFReG1HZDhtVWt4MVFXRHluTjgzaVhXMjJqdlNRdlhXXy1ZUnBqODFlcmNVSUlTUU95b2V3N2d6M1RYX1N3bWdGZUdXaUQxOU4wdTlxcGo3dnd4NWFxZXg0UkFhbEwzcTJpVnFQUlpzTlZQb0hVTE1oenJUd21xcGlESGpCbkZzZEtmV09zY0JSeFBsLWY2aVNpd0JwQQ?oc=5",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "published": "Mon, 07 Dec 2026 02:20:46 GMT"
+      },
+      {
+        "title": "DBS Foundation and JA Hong Kong launch “Finance Park 2.0” with upgraded investment learning and financial journal - www.dbs.com",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPV0JhRnBVTEpITXgxN1Z1SlZPeTBkQ2hQZWlES1I3Sm1Kbm5yaDdYdDhQaUlteDhETHp5RXNIelBWTl9PeHJMd3NMMG9tdHdScG0xWHZKSGpIZFJpXy1ocjM1QUxtVzhEa3pQeU1EQzNSaEM1OUU3MVhvZ0FqNG1QT1lUcGFXVmFFdVFTclRB?oc=5",
+        "source": "www.dbs.com",
+        "published": "Mon, 07 Dec 2026 09:16:41 GMT"
+      },
+      {
+        "title": "Financial Markets Daily Report 07 December 2026 - CaixaBank Research",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVUFPRk5MZHFoQWNzMmNocVdhb0VjVi1NcjRQRFZYdkRfdF80WEpTTkdsMmpTbUhmRENwTFBsVU9ibEx3bHdYVzk2SHVYcTQ2eTFNMDViOEFOWEVCX0x6d05IUEs3N0hXS1k3VV9Ibkd0WlVyWENZVnNyTVhSQlpSNlcwUlNqNHdBbXgwM3gxaUR0Vi1OTG9oWmItVmdHZw?oc=5",
+        "source": "CaixaBank Research",
+        "published": "Mon, 07 Dec 2026 08:02:04 GMT"
+      },
+      {
+        "title": "Private Credit Faces a Courtroom Reckoning - Global Finance Magazine",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdUpmVEZSRzFwVDB4V1N6MXR5YXYwQkxxalZFa3J5X0dYNTV1Z2JUcW5uOS1vMG5NS2lESXpzMjZJSDNaRDY2X3Y5aWdlN0p5SjhfX1NMblM0aEs1NDV6UGNjaFNpb1dJY2JIQWRfWTQxTzFkQmRaWmlXaWZGYzBHXy1B?oc=5",
+        "source": "Global Finance Magazine",
+        "published": "Mon, 07 Dec 2026 06:00:00 GMT"
+      },
+      {
+        "title": "Gold Prices Hit Two-Week High; Muthoot Finance And Manappuram Finance Shares Rally Up To 5% - Kotak Neo",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYW5QVDduVGJZMWZ2ODBKYmUtNjhUaTNaRlU3T0FHU3BXZzhnRkhmWXFfdXhNVXpoZmdybHNWRHNDSjlsaVY2SFNjSVJwWTFwM3JwUTJ6VDRMa210Wjc3VTBWeURQT01TdUFpWjZWbHlGOTQzX3pPS05JVlBTQmcwUEVzOFhPQ3VuRmdNQVFTejFYUHd5bWpzSVZhNHZmanlOVU5RWHFOQUU0bHpSR2dIOU1JdS1YaFhZVmx4NEp3dHE?oc=5",
+        "source": "Kotak Neo",
+        "published": "Mon, 07 Dec 2026 06:39:06 GMT"
+      }
+    ],
+    "World Politics": [
+      {
+        "title": "Israel's Eisenkot says he has formed a new government for parliament approval - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSmpLVTJrNlJMVlVkcUc1UmFBcjJGYTh1UVRXZVFMbzg1VlNENVVaaE95b2tnY0ZFQVNGQ25mNnJqOFRMa3ZzSE85ODNsR0xvM1h0cUdHMTZMb0dmbDZzT25KVjhQTE5qeWJybVd6elpsc0pQNEp3S3NQYkoyX283R1F3bzJ1MXRxSTRaZzNZdGcyTXZpMTNVaFR5dHlfcHl5U052Ty1pcFE4OFNMei1YLTN6MNIBuAFBVV95cUxQSDd5NjhDSTZRVlctVEJtSDV3SHpnZk1IaTU5ZENhOUlGcEhJczdIYW4wZmFpd1diNGV2Q2t6UlhrOHQwWE1BMnJFdWxoR3JCbHk0UXRWc012YktEN3VvVXRjSkhjY3F3ckpkbzFJUmRNb1pURlBaVGI1WU1nM0pZaUpuR2RFNzl4NHpTZmJFVnU4YWlZOTZHclJRODBjOHdsVTV5cVotRVlheUF4MHIxRlhIRkl3dmNn?oc=5",
+        "source": "CNBC",
+        "published": "Sun, 06 Dec 2026 21:19:11 GMT"
+      },
+      {
+        "title": "After three decades and two comebacks, is this the end of Netanyahu’s political career? - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbUp6Q3lZRWc3dkNQRVNMajhvVHN1RWEyMEtjeFprUUJ0UHlHMVY2NVlvcjhtRmdrU0drYnpqN1hmVkx5U1FlUEV5dW05QUhhVVFTRDlqRkxKb05XSERzNV9VejVCcEY4NGVPVS02SzdYVWFXcUp6c2NpQ19lRFpLLUlhTm44Y2c?oc=5",
+        "source": "The Guardian",
+        "published": "Mon, 07 Dec 2026 02:35:00 GMT"
+      },
+      {
+        "title": "Israel’s Gadi Eisenkot announces formation of government - NPR",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdUNvNnFqSFZRMHpFb0NBeEdoZnB2SUZ1VXFxc3BhS0FTX3ZkZUlQVUNpTzlNMGZRTmJOaGsyUkJtZUhwU0tKa0ZDUUgwUlJmZl9xbkhyR0hjbjUwRnR5T1dxLWtrUGlUazlKNFlUQi1tZ1JDc1BnSGV2T252MEx4Z2NIdWFsTDFrSlU1d255TWpHYVdpNU1hSzl5clpaOUZUQmc?oc=5",
+        "source": "NPR",
+        "published": "Sun, 06 Dec 2026 22:49:07 GMT"
+      },
+      {
+        "title": "A Constructivist Reading of Current Developments in World Politics: The \"Correct the Map\" Initiative - UNU | United Nations University",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRkEtb0t3T3ZQSkdlV3NWNDROU1RXWjJ4Tm42QkszVGpZSDhBcXhlYkRoQy1uOWotbFhJWkNEVk1uSkN4dEFPWnI3VTZ2ak03SDJqMnRxTTNrUmFmRUp2RHczaGZhUDN4WHNsczBON2V5dy1pQlMxQlBET0FtbjJLb2pRYUE3UXNSNEJaMVJxQ3laalp4ODRkbkh1QWtESkpfSHdjZFc0WXh2Z1U4RG9HcC1B?oc=5",
+        "source": "UNU | United Nations University",
+        "published": "Wed, 09 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Who is Gadi Eisenkot? The ex-war cabinet member set to unseat Benjamin Netanyahu - ABC News & Headlines – Australian Broadcasting Corporation",
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOcU4yNFd6RjF1dXp2SEh1X29mT2lrcFlnenVjZV9TT2Jtb3F2QVFPTGhNTGdPT2V4NDZPeWN5aFRUUDU1TWNVX2hqQkVycVU5RXlSLVJYUVNmTU9IOHhNNU9TV1Nya0phbHd3Z2VKR3NWTl9YWTBIN2xRNXYzbGtSTmlDMnEwZlBzRjN2eUY5RlBwZzdYMFJDVXVzTm4?oc=5",
+        "source": "ABC News & Headlines – Australian Broadcasting Corporation",
+        "published": "Mon, 07 Dec 2026 05:50:16 GMT"
+      }
+    ],
+    "India": [
+      {
+        "title": "90 pc of India's aviation market controlled by two groups, says CTI; seeks more players to boost competition - ET TravelWorld",
+        "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdVVyM25ReUQ0TVJCQWJFVVRTQnVsS0UyUVBmZ0xrTFdrNy1NNC1kZHJkamFSMEJ0MWJBcnE4WmIwVXdyYTRIZmZXbE55UHRjWGNrVjZrOXByOFBLdlN4WEtDRU5hcVY3VllDLWZvR1BZRXpiaS1FVWdZcWZMVVlISGpBMU52WUlKaGk4djF1bW9EOXUtMUktbi1RbWNDQnIxMzE1R0RrS2hTZlBBdUhHdGNTVjNMX0Y5bW9iUmFwTjlDeUJEN1RLSmhPRFZ2UHpnRnJITVRPNFRqMkxtVjY1MGFRNm1rbFJidEtaaHNscnlzN0RRZzRLNllfNmRYUTZpb25GaVZaNTNfbFA4MGVV0gGUAkFVX3lxTFBvbGE4RWY2bko4V2R5TUJ5M2FZYUJpRk94V1l6cUplUkotU3UwTFhVdEhqN09pQzVEZFMwLS04QURtZG9aRnMzN3VUMDE0d2hSZmNaMnBMTzRZVF9GaGxXOTRTaXZLRHpGejB2OGQtdzN5OVl4RDdxMlY4Z1J6b3hQMjhIYVhUdmhlNWhuVmlTdWFpeThVekdibmZIZXc0MENjcWRxaG5HdnVESzlqbWtHNHdPdzhrbWI4dXRUMFMxMC1iRUhybTFRam9vN1FGQ1F6dUVqc0QzMUFCclpEZG1JQTNTaDgtRWROdy1EODgyT2h1TnlKaG5EQ2RuZTNlSkFuVmZnM2oySFFpQmRrdFhES1VLUA?oc=5",
+        "source": "ET TravelWorld",
+        "published": "Mon, 07 Dec 2026 09:24:14 GMT"
+      },
+      {
+        "title": "Covenant of water: On India, Bangladesh and the Ganga Water Treaty - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcXhRUGlaUzVLY29OcndzdjlTNVF0Wi00bHljeS1JOFEyaDRTaEtDcVdvQi1yelNWLVJpRnJlSU9nMi1tVGhvOUZySWVOWF9taXJ0ZHpsaVRMQk13UjdIUmNtd2xCeEhkVUczcGtTNGhUcVpBS2kzMVFWc0RTYXd5V1IwNVdHQmdNVjFQTHpXc2lXcU9nZThaRm5NaFkyMVh2bmhQeVlRWHk2YnI4Z0NVZGVpMUM1cUt1TmliU2YteVVqRWpVVkHSAcwBQVVfeXFMUExRMXZ3ZGs5VGU3c2RYUnRGWERzeEVGM1pabm1YT0JOLUdHdHNVN1ROUEE2dnRndloxb0tJZ2ZPYkM2eHQyakpPVFN5ck12QkhFQzV1LXBpM0p0MGxoMTB2WE51RS1RMXlSMXZpb2xvNjd6X3p5N1hTMzNfYVBONHV4czNJWUdxNzVDSmE1Y25IeXFnWk9MYm5nRlBDRzl0Ry1YdjBfaGJTeV84R2xfNXRPR2x6YzNfUmhlUTMwN0lOdS1TMjJTU1UyMkJw?oc=5",
+        "source": "The Hindu",
+        "published": "Sun, 06 Dec 2026 18:40:00 GMT"
+      },
+      {
+        "title": "India win all 30 Senior Gold medals at 2026 Commonwealth Wrestling Championships in South Africa - News On AIR",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSDF3djdwTE82VjJnZ0c4VHBiN2tTMHFSR20yOGpESjdYLVJ5YmVOUkt1amV5a192Z3p3NENKajVzX3RLVC1IRzNvZWlMclJyc1FjV2djVHBfWGplX3dYVldTaWI3ZnN5QllLRURfbG5Da2tPeFRzU1l5bk1RcG1LTE5KQW1HakNua3lWUGpnX1l0MHota2w1REYzbG4wM1ZtcUxRcjFQZDRBTVl4TGxFMjZ2Uk9URzYxeHoxdldJMA?oc=5",
+        "source": "News On AIR",
+        "published": "Mon, 07 Dec 2026 01:08:41 GMT"
+      },
+      {
+        "title": "Semiconductors: India's chipmaking ambitions are taking off, but the real challenge is ahead - BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzRUsxV1doV1R2VldMemtDa0NsaUcwR1VHMVBJVzBPcUl0SURyOGRMLXNIR0doZjZuQWhVdzR2X1kwWmkyYlRfR085X1pobmxZU3N0d3FBdV9UTms?oc=5",
+        "source": "BBC",
+        "published": "Mon, 07 Dec 2026 00:28:13 GMT"
+      },
+      {
+        "title": "India’s plan to supersize its parliament has sparked fears for its democracy. Here’s what to know - CNN",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQU3lPbkh0emc3ZVduejRaVmZfeVlXMmZNRzJpT0NocjZ5Z3BuZzYxTTd6enpDTlVrQThJZ296Nk1uYU16ZnZub016Zi1OQlJ5bFRwSG5KN3ptLThuQnU4TlRrN3hTblctRG1mRTFKckcyajg0bGljTjlnbnR2MlFUanctaGNSQQ?oc=5",
+        "source": "CNN",
+        "published": "Sun, 06 Dec 2026 05:28:28 GMT"
+      }
+    ],
+    "Andhra Pradesh (English)": [
+      {
+        "title": "Andhra Pradesh Assembly to ratify delimitation, women’s reservation Bills in special session - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNN2t4Qml3elZOaUhZUmV2UXNtZlgxRXZIdWEtSWZka2hoX2lRNzdTM0ktUzk2cXo4dlN2b1l1VGI5WU1lUEtCQmhKSDRBY0VQRWNvSWhlNENSaGZiMVYzcXhPUXBoRzM3OEFXSnB1NTZOTXBaMjkwV2NCazJ5eUF6NzNfcGxrSGl6UHI5al91N2s2Qk5vUjZ4Y2FOdEFwSW1iREx1RmZhczFuXzBxVUR0XzJCR3FBOVBYczk1cklhSWlwRG5jdlVPdVc4SWx4cl9QTHRaamhmS2UwNzZrQmpXalQ2SlQtOGQ4UVJna1RYODd2RkdsYS1R0gH-AUFVX3lxTE5mcjRKUEw5QTBuWlRtVGM4TWhTV3RDV2VTbVZSemhnUkgySzQ0UHBNRzVIcUNBOTFvU3pvNXZyWjdXRXppNUZyeWpORkQxdFF4Wnh0cl90dTJJT3o0SGh5Y25HZDVuZVBlY3NlUVBnMVM4OEVaaF9xc2x4RHNQTFZlYWlFSmRNcThYMWJ2aGYwWVdmOC1jWjQ2cDNmcUc2WFhIUWNpc0hqUGdIT0taVGhRdmk5UmJTZlFiN2QzQVNuQjNkYk8zMlhFdHNGTG5VUlNUdG9tMFZBLVBtMTRYcFpzM1RJNUtIR3J6N1JUN0VFanNUY3Jramt4SmQ0X3Jn?oc=5",
+        "source": "The Hindu",
+        "published": "Mon, 07 Dec 2026 05:21:27 GMT"
+      },
+      {
+        "title": "Chandrababu Naidu moves resolution in Andhra Assembly to ratify delimitation-linked women’s quota Bills - The New Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQdHVBbXJfMEZPMVZtTjFaRjhreVVrc1Z3dGpyNDdSQm1CMXkxdGJ1dTFXYl82dDJXRndVamJRM0VuUDcyT0k3dGo4WnBnUHR1dHNjb1Y4RC05RmRWYXBNekZuckF1bWlhdFR5dEp4ZF9RNUYtOVdfRzNacUZ4VzNJSG5rTkc1aHRudUlrZnV6ZXl6dnF6dkR1NEpUUU01ZGctS21WNkFVcFZMUTQ1bGJ4X3hjb1dQczBiNHlRc1c4NjlYQ3NadUUtaVNvV3FzbzFfQjE1VTJfLW84MTh6VGdGYTRPSkN1M0N3QmFSN3JPdkRkS3dRLVhxX291MkhCQdIBiwJBVV95cUxQaFF6Z3lMbVNESHRCOTE2aHQwLUtXVGNmWTR5cXF2NnJocjBYLV9tcHNreFpQMzhCeUhxTHk3emZJQnptS3hqclVzVTYzV0tkLWxxU3k2amdzSTFUOHhYQ2MwdVA1Qzh1MmRrWWprUGYycW1nWWZPNUtzNkxRX0VPWl9VREVWX1FfYl9EcGM4Y0pqcWtTTlRackRFZ19hU2tZLXVkOHVWaVFQRjZQN3hIYkVpMklWUTFLRkdpOUlmUW13NTNLaU5FLXN2c1NhNHg4anowaW5EYTViZm81ZjRoWV9VbzFpbl9ENnlpelg0aEdCLXEzbTZIMHBhenhLbGpMdHZ0M252UE1lRVk?oc=5",
+        "source": "The New Indian Express",
+        "published": "Mon, 07 Dec 2026 08:01:16 GMT"
+      },
+      {
+        "title": "Andhra CM Naidu moves resolution to ratify delimitation-linked women’s reservation bills - ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRlNCVzY5MDk3clY4M1kwQUo0eUE1UVIzTFJIbHBnclhyNGh3Tmxkd3N3MzV5cVFlR2VTcTRVT0pkM0c2Rloydy1ra0h0dmM0U3k3WHVXa0NKck5odmpEcUZITE56YV9RMGY0RUVpNG55TFRENzNkNi1sblRhcWZaYkxWdVoxblIzMnhRWmFGNTA4YnBpUkRmLUdkVDkzSXZKQTl2b3k0YWlIOElXbk42UEZJYWlvQ2lJODJ6WWtsONIBxAFBVV95cUxPM3pKQXpsdmlCZ1ZmSm1kclJIV0s2bjBtYmsyZ3RnX0taTDBzVHRvQ25hWGRGQVExQl9iQ2hCZjZJLVBnVEFLVm5fbDE3LUwwLVFmOHhIYXB4blMzcWNDWFpURGxhNkxpTl9qellwRDNFWG8tUVFUUFViY05BQnNRTnFSQ1hsZHhCVlB6RlhaLWtvSDJObVBVMXJHNUhUaWF5WXVVUG5TS0QyZ0RrZHNLalJ3RkxnbzVhUl93WnJjbFdtWkc1?oc=5",
+        "source": "ThePrint",
+        "published": "Mon, 07 Dec 2026 03:45:19 GMT"
+      },
+      {
+        "title": "6 killed as car travelling at 100 kmph crashes into hillock in Andhra - India Today",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOT1RIOV90T0tQUkRsbS00LXdsRGhSZ2tvRERJQTRsSThKSXFTSDdsRzZaRk1Zd3QzbXc0U0wwdHJkNWMyaVgxNmVQU3dIeXRwM1haU3VmdFZLSFFRZTVXSHppX0tvdVllNzNZcmxPTHVBYmJVT0RYMlowalN6TTFIUDYzT3JhRGk2UkVveHZlOGdMc0J2TFlRNlh4b3Zaamd6TF9ZaEZEUklWX2VDTUdWcE1GUGxUVFNmd09yVUNaR3gyd3BHRWoySGJpNDVVZFdY0gHWAUFVX3lxTE5GUkxKRzF4dWQ1d1NLeEs2SjdtU1JyWjlZRjR3c2k3bnUyTjI4NW1qeF9VNmtnNDUxRTJqRXRyMHIyS056VVNyeVpjcjhlWnJQdzNKekk2T3lWcmRWbmd2TDVpTmJleV9zZl9iV3FnUENBcy1rSUJ4WmZYelZaeU1CY2Y3bzg3RmYybWktYkFCZzJwd2V4cWFNRnVyTnllbjhYeGwyU2dpZG41NkRwS05GTjI5SzVoX2ZkOEZwZ055UW8tb1NYNjdpaloxTGNvaGhzbzZ0c2c?oc=5",
+        "source": "India Today",
+        "published": "Mon, 07 Dec 2026 04:59:45 GMT"
+      },
+      {
+        "title": "Six youths from Macherla killed in car crash near Nagarjunasagar in Andhra Pradesh - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNRzQ5VjVWZ2paY3M4Z1NUTVlaVGNTZnhVYm8xd1Q4WmtKWkxtZ3ZocktRQzJ3TzR0QW1IZ0dhY3hmWk5ERzdURmtmdnltRFlYTEptT01SaFRfNlQ3WFgtNk80RjFVTjgxam1DUDRob0puS3EzQ3lvQnl3NFVnZzNzS0d3YnBZekFnWFNmZ1I3QjFXWHVpZGc3TVNBUjE5a2FyV2g5eThNRjh3X2lFQ29vWnBsbEtZUmZSVmhqQnJQemxqYUZvb1VnVlNCZXJEcmpFVkhfMUpEQkFDcHpQV1FPRW9FOC1QMEdyV0JWUdIB8wFBVV95cUxPYTJGWkxvQVJtdHUxdUQwZE4wRG43UDdqTjZUeXkwQVR0ejlNNWNQRWJzaEJ1ZU13c0FBdWJYZll5cXVNUS1UemJTaFpSc3hrNEdMV0JNZUFuMzFuMEROUzVCcHA2VzBXbENiRndVQjc0azlNcGYyY1FkTlptdzdSczZvYUZOQVI1QndJQnZTOTk1SndkQ0NTUVl0bXF6elFwZnh3UFdjVzg2Z21fR09TSjFJSGl2X21yRU9pYTFTaDl4RHFhNHZ4TGVyWmxNRDNmc1pQMW0yR0NlQVpOZnU1TFZ5aGgxeS1SVzJ1RGUtOEhuT0k?oc=5",
+        "source": "The Hindu",
+        "published": "Mon, 07 Dec 2026 06:51:44 GMT"
+      }
+    ],
+    "Andhra Pradesh (Telugu)": [
+      {
+        "title": "బంగాళాఖాతంలో తీవ్ర అల్పపీడనం.. ఏపీలో పెరిగిన చలి తీవ్రత - Andhrajyothy",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSXU1QXdEQkdzb1FpMkFhUkxPQUtJWjdsQWZGRnRXOUtQNVlobXNrUkJUaUZCRnEyR21xM25jQV9iMWg3N3FJakF0aHJCekQxdHNwYlB3dWVWX1o0eEdDYlBaU0VFX3UzRVBIY2tCZkRSUTc3WDJjWmhLYktvX1YyYnkzdlpDVThHQzA3eDhQM1hRX1I3bGZ3a1NJd21TcDJDRmNHQTlNZnR5TjhnNGw5YUlwNnk5dWs?oc=5",
+        "source": "Andhrajyothy",
+        "published": "Mon, 07 Dec 2026 05:01:21 GMT"
+      },
+      {
+        "title": "Weather Forecast: చలికి తాత్కాలిక బ్రేక్.. నేడు తెలుగు రాష్ట్రాల్లో వాతావరణం ఎలా ఉందంటే? - News18 Telugu",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNcDM3REZHbnd0c21aVmlQWERTb01YNjdEWUd2MnpORGtGUWo1T201bWU4eWh3WlBFRUFTcUJUZW11OUxTcGxpU2xqUWI3clMyMzk4MnpqODFkeEgyN3RLWkhfTzVHUVlzZDBZLW9RamJscGk1SFZyYnVKM2FLOTRzcXBGVm9BeGpFM3BOS05nSzU0TU1CZFNodWZ6SGk3dmJ6UFBtV3Npd0dhUDZXSzVxeEZCR2kyak5jRzZ2Q204eEJRUWx5VVA5ZGxIUmNIZHhqMlJNTGQyMDdzczBxWTdxNkY0MnY?oc=5",
+        "source": "News18 Telugu",
+        "published": "Sun, 06 Dec 2026 23:41:00 GMT"
+      },
+      {
+        "title": "AP Telangana Weather Update: ఏపీ, తెలంగాణకు వాతావరణ శాఖ అప్డేట్.. తేలికపాటి పొగమంచు.. ఇదే స్థాయిలో కనిష్ట ఉష్ణోగ్రతలు! - 10TV Telugu",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLXg5cjM0VFFkWHZLVjRweFoxZnFzTXFzSDdSb2ttaXhKYkdPMmI3U2R1UlZ1NmRMU3R2V21yOFJPMjVCT0tlSlFSNzJvOXlvSWducEJ1Unc5TkpqaUV6SkJMLXQyc1R6LTZvbExScU5zRjFwSDVrMzQ3OWtvRkgxNndUdklFTFhSY0FHTTFiVWdXRzhxWHNqT0hYQmpONEZBQkxWRHlQUlkwM2xwN2FFNUNBMDIyU0pmaGZJSlZwRzAzUWhZZFJ6ZU43eVUxVC1mVzlzSkhpQXJUZ9IB2gFBVV95cUxNLXg5cjM0VFFkWHZLVjRweFoxZnFzTXFzSDdSb2ttaXhKYkdPMmI3U2R1UlZ1NmRMU3R2V21yOFJPMjVCT0tlSlFSNzJvOXlvSWducEJ1Unc5TkpqaUV6SkJMLXQyc1R6LTZvbExScU5zRjFwSDVrMzQ3OWtvRkgxNndUdklFTFhSY0FHTTFiVWdXRzhxWHNqT0hYQmpONEZBQkxWRHlQUlkwM2xwN2FFNUNBMDIyU0pmaGZJSlZwRzAzUWhZZFJ6ZU43eVUxVC1mVzlzSkhpQXJUZw?oc=5",
+        "source": "10TV Telugu",
+        "published": "Sun, 06 Dec 2026 01:32:33 GMT"
+      },
+      {
+        "title": "AP News: LIVE: ఏపీ అసెంబ్లీలో డీలిమిటేషన్, మహిళా రిజర్వేషన్ బిల్లులపై చర్చ - Eenadu",
+        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb3NNSWtMa3BMZWxEa2RQeGh1bGhXemRNbG1KMjA4RXFJZ0dYR1hPX3pkSU9zaENmNWtxNXlwN1l4SjhNemNReXN4SE5IMlJNY1M0czJzMVVPaVB4SUZBNTdVYmMtUTYxNzF4X1BJVFQwemZMbDFwVkNnQXlPaVpySUYyYklJR2lVR3FuT2xveDdtSndsY0x2NzNRMUZzcTQ4ZzBFeDdVazBzXzBjamlKOTJuQldKaE1DTVNBd3QySTRnUdIBwgFBVV95cUxNb3NNSWtMa3BMZWxEa2RQeGh1bGhXemRNbG1KMjA4RXFJZ0dYR1hPX3pkSU9zaENmNWtxNXlwN1l4SjhNemNReXN4SE5IMlJNY1M0czJzMVVPaVB4SUZBNTdVYmMtUTYxNzF4X1BJVFQwemZMbDFwVkNnQXlPaVpySUYyYklJR2lVR3FuT2xveDdtSndsY0x2NzNRMUZzcTQ4ZzBFeDdVazBzXzBjamlKOTJuQldKaE1DTVNBd3QySTRnUQ?oc=5",
+        "source": "Eenadu",
+        "published": "Mon, 07 Dec 2026 07:13:52 GMT"
+      },
+      {
+        "title": "నీ అభిమానం సల్లగుండా.. కొత్త ఇంటి గోడపైనే జగన్ ఫోటో వైరల్! - News18 Telugu",
+        "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOOFhoUnNjN0xSN3VHbmJoQXZyT1gxM2VaZmRxZkNYUGxFNlZaYmJSdEVhd29YdVUxdzNkUE1ma2xhQVFSVG8zX05MdlRSRXctTkZfUEdQclNzYkcwdURrd3ZMQ21LcHU0enhIRnJ4cVYxR2FiVUx2dEo3NHliSDNPY0FpTkpDR3pvc2RXRVRpdEpNSElyUWpXcjBhdDFMLWhUcVVWZnQ4Qi1tWjhfdXl1SVFpQnplS2JCamtCSXpydTE0QUJRQ19iX2g4aVhlWl9JVnpwQ3VmTmNEMGhuOTFSMHNobWlBUzhRaHBfNVBUNVZHdXJDY1BpUA?oc=5",
+        "source": "News18 Telugu",
+        "published": "Mon, 07 Dec 2026 06:24:00 GMT"
+      }
+    ]
   }
 }
