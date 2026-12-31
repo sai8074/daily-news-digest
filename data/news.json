@@ -1,103 +1,109 @@
 {
-  "generated_at_utc": "2026-12-30T07:37:54.159531+00:00",
+  "generated_at_utc": "2026-12-31T07:41:56.791177+00:00",
   "categories": {
     "Tech": [
       {
-        "title": "Google says hackers stole code from Gemini AI models - Al Jazeera",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1kxbGtxWVZDTm1mMUJGb2lOTmkxTjBHODRRYUlnN0VnUVJZZWMzUUNnQ0MybGZrVXcwWXZHN3NMOXctVE85dmIwNjJCREwyLXNFNkR6bWNBazQzNy1hcXhkSWRFN3VMbUZ1c3pmNjFwbU9DZDVHLWxHU2tZVFNkTG53VjMzdVhlUEdrekxKYmdiZ0tONEN6a2RCaW5EZ9IBowFBVV95cUxNZ1VUSWhoSmdzRkVKLWVVb3QtcjZ4bXdBSnVUNENKdExqZTAyTnA4ai0wM0lYNXVtYmlfUXQxR25LUHIzSERqSURaNnpNdC0yVGlSamJKenNMOE1LSFJwT1g5LXlJX3hONVIwaHFjeUQ2MjF0Y19oM1RoeS13SDA0aXhCTFV4X0VOREp6dTIxU0ZlTXpzejFVanN5WTZibkFjVUZ3?oc=5",
-        "source": "Al Jazeera",
-        "published": "Wed, 30 Dec 2026 06:07:25 GMT"
+        "title": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+        "source": "The New York Times",
+        "published": "Wed, 30 Dec 2026 15:27:25 GMT"
       },
       {
-        "title": "Technology helps detect possible ‘Jerdon’s Courser’ call after nearly two decades - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOREJ2WnVvdUx4Mzl1QVpuend6YmFKNlZiTnkzUzhYWW1vZ21mOEZJekRsV2FwTlo0Z1FyRUYtMUlocGMwMnFoT0JweThrbjREOUtITXZnTXJrRWhBSjNUV0kyX1JPUEo3SVA4MXNsQlpGMWQ5SVZXQm9VZVVqZmtHbEhzSDJWdWJfZV9WLVFkT3AwU0duX0l0d01JSFBNWlQ2bmJna1VzRE9VaV9zYVhXTXJpM3BwVmxfMnppb093Ym1HWG43TjA4c3lLT09iZ3NvTERzVW5XdEs1V1Z0bzFlMXVzZkRkMGPSAe4BQVVfeXFMTUNGRXlmM0hiamMtanlCUkJ5SEhmQ3JUYng5X2N0cms4N0ZoYVg3R0NNUGRmN2hpbmY0WWRQdk1yRXlQRVVaSjlyNHlLMHotTVNCUzBoOWlQOE1BSVFidlRuejlXd0o3YkJmck9QNTAtYW5FblJhWXh0bVpQbVNkRHpSRmtQUlVQQVczdHhqa05Bd2s1NDNMZkUyVXlNLWk3THVBWjBrMUdjVkVKMFFaVG41QWQ1R0xyT1dudVdFSjV1S0FKUU9GRTRqVGw1d0RFTkxWR2tXOVFlNm9yUnZrRHhZQ3hCbFhLVG9taXlZZw?oc=5",
-        "source": "The Hindu",
-        "published": "Tue, 29 Dec 2026 15:12:15 GMT"
+        "title": "PowerAmerica and DoE award $21 million to advance wide bandgap technology - ET Datacenters",
+        "link": "https://news.google.com/rss/articles/CBMisAJBVV95cUxPSDluc0xQSlF3U1JRdmxXcEtmcTdOVl81N3U4V2dKVWt0Ym5saWpDd29sZXREWmExRjdLaTlXX09PTW9ZdGV4YXVMRzI5b0NNRHNuOVBoYXVHOXVYX0JKYTNiZE00TVVjNWVqS3V1SXVCdk9LU0RYMU1aN0UyMk0wT3lrTDJVcDVRY2oxVXJ5WnVvZnFKUmlULVozWDlwdVR2TU1rVEUyX2tNR2FwdEp4U2h4OVJUdWdmcE0xRjhqa2p5RnVJOEd1QlVVR3llejVDMTg4RmdMaUQ1YmpINWd0WFRaUjZiOE1LWWRxMDU2U3U3eFg4VDFLZkxndVVQNWtHTUQ1ODhKS293cTdzTXBRZlVMZldKaFlEam1KdzRIYkRsNVZXdVlHb1FOYTlhWDFi0gH6AUFVX3lxTE1lbXcteHZHT010WjlRTjd1elhEMlJEWEFvS28yY2UzelgzZU9xUlhVdllVSFIxdGI1UGU4NXlobFpNeV9KZDVuRk9WM0pJS2hSUVJ1QXh0emVVV25vTTRJb1pqVWVkcktBWHlRTTg0SVJwOFFVMUIxaFl2OXRhV3pLWVQ4Mm1DQ1pzN3gwck1lV1gtc0NvWlVZSnNCXzRBNVZPalJXZFFSZmxrVkpsMHNPdFlERDRpNDlqVmd3d1RtZkROUkdBV3V1SnRyVXlIVUxIYUpnVkFMV3JSLWtFY0VCWW5GclQzd2xDdnBsRllpUm5KdmYyZ0xPaVE?oc=5",
+        "source": "ET Datacenters",
+        "published": "Thu, 31 Dec 2026 02:53:28 GMT"
       },
       {
-        "title": "Rajya Sabha passes Railways (Amendment) Bill, 2026 to facilitate new technology transportation systems and enhance passenger safety | Akashvani News - News On AIR",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN1FUdHZUcmhkTHF5b2d6Q3dBR0w4dHg4Z0pZem56Zk91TGVFNElJUWVqY0l0RmJfd2x3dEV2VGNxWVZTdk9BY0Y3RmlyVF9Ib1JuOGo3d1BDdUxwMDJvTjQ4UHhmQnQwQV9tTnQ4VVJCUDV2akNVMndQbGRRRjN3STVGMjIwRnZ6M2xXMGdqeUdqdzNhUGRGZnJ6Y1lkcWxTMDBWTnBuMmNqSVllWGpDWkRZZFlGeEJyTHR6aTdhUTJLTmpuZWVabQ?oc=5",
-        "source": "News On AIR",
-        "published": "Mon, 28 Dec 2026 15:31:47 GMT"
+        "title": "AI will bring ‘magical’ medical advances in 2027 but humans run risk of losing control, says expert - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTkJkTzVOWVBRTG85MjlKTlhMQXFpM0JhYldvYlJGQUJJUFVjUVNUX1dNdnUxYVM5UlhtTmx3Z19aUkhheENQVTVDTVc1dGd3VUlpS1I2Y3l0Y05WazFtSnY5ZUdzRmtmZXdXVjdpcW05U1V4aHFMYzlmWk55MVg1WHRCU2lMWnZtb2xvOVVOVV9aaWlJekhwSmg4djk5RFRGdG5rSWQ3djF0aDloUThSa2pJZlppaDFPMlVyTV8xVFM0QlB2S3hXalNSc0ZDZVlaa041aFBRNDlUV1RXRmN3OXNR?oc=5",
+        "source": "The Guardian",
+        "published": "Thu, 31 Dec 2026 02:30:00 GMT"
       },
       {
-        "title": "Four predictions for cybersecurity in 2027 - MIT Technology Review",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaV9uUUpwTHlLRUtZZEREUThwb1U0NmpFWVd4RW9ZMGlDSi1ubWtXMHIyaXVYQVBtTmYzdXBFcGlTckxwb2twOVV5cnVLbU5FMnFaVVNYdzZHaVdyQ0JyQzFPampaZG14SjBLNDJsQ3NYWFRhQTY0c1E1ME9hcWJ0ZnVUXzFsdHN0RTVTWWhXTE1HTmxEZnhpNnRFWdIBoAFBVV95cUxPc0F3LUJ5Wjgzdmk3UEgxUjhzOUVraE1JYkpwOWw2NHhjdDJGd0FwZWM5VzJ0NzBRS1JPYmRER1B0SlVBajFSbjRLMGd4M3pxOVhwMEFiZGxDQzdiYl9wd0Z2c1ZMU1Y3by1fWnI4Y1NYb3B2ZEIxdFZuaTUtdDJwZ25wSVAtSms0TEJNbGduQ090dFlyV2M0S3l5dkVHOGR2?oc=5",
-        "source": "MIT Technology Review",
-        "published": "Tue, 29 Dec 2026 10:00:00 GMT"
+        "title": "4 trends that will shape India’s technology and policy landscape in 2027 - ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNzZCM2dmZFcwNGRJeGlBTjFVVF9SSXJZbkJVYmdpMmVQMHZkUV9PMk1xZHRpQVdrSVFVVkY5ZTJqTHViMl9HdEZ6eTNwQmlTN3ZrQ3dOdldncUFPWW9VM3BjaW4wbTJldlFkNy0yMDBMU3lIbTZhYUNrNUlNeE5Yb3dVQmM5VENTbHfSAY8BQVVfeXFMTkhhWHlrYzlsRHRJVEtsS01fZjUtY0xmVURHc0RRMlpJYTFEY3ZhM3JKdll1VlZ1bDlqTGFNc09zX0xNclRxaGdwOG5zSWEzZHNGWllGSm5KTmNLUXhHOXB1cF8wbHV2MGVCS2JGQmM4d2cteTRvNXRNVkJELVJRaURfX2IwTHJHZXNpNmZLcVE?oc=5",
+        "source": "ThePrint",
+        "published": "Thu, 31 Dec 2026 04:00:47 GMT"
       },
       {
-        "title": "Cuba's Reliance On Chinese Clean Technology Under Threat After US Strikes - NDTV",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWG5hYW51cE90YUFtMnVZZENYUlBqMDU0aWJIYmhWcVdrTEZQRlo5dERfeHZlT2NqZDJpVldaelczSlBvTzJfUF93SFFWc1Eza2pKVHR4RG5JQ0dnMUVqR0EyUXNmdWtqYk11N0NVNHlUU3ZaXzZGRC13Y3pmblE5UnpERW5fQldYampQS1JBY2RQUHU5blhhTFRtWWRINEMxLUpIdlhrX0dUWkhHYkg5NTctd9IBuwFBVV95cUxNSGk5YVViSTQyOEc3OXlURTVxbmxlcWFUT3RHMDFQWHV2Q3liejV2ZE1lWFpZSU4wUzJWd0R6N3UzemhTdFdQUEpDN2hjNVJqa1FiSEQ0cFdhMmdqVUg4ZTNiZmZiWkxUejlhdHJkOWJfTHVBT2NqU1JGejZYV2d3NlZXNWZNVFVYY01jeWs1WHBPZVZvQXJLNlVvVExfN1lzOXY5c1lIY2twcWY0SjdVbEpvYzE5WVhJX3dz?oc=5",
-        "source": "NDTV",
-        "published": "Wed, 30 Dec 2026 07:05:33 GMT"
+        "title": "Testing the next generation of space tech while plummeting towards Earth - The Economist",
+        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNR1dSMnB0S1hzQmt4VDFWZElDOTRpRk83NURUdzN5VUxhbFdvSnlaUE1HS1NGV1VvaG0xdTBEaEdldmsycGZUbUowZjkzYWtWZlBGbFVEWFByS29BTXEzdDlZbVBkb3pjanFRWC1sOTQzNkd5SU5qbFljRzZRVklwb3Z6azc3WGNBcERQWEhxNHdOVllpQ1lKUmswYU9JamRfbFZqWlVEeG9zWjJuS0YtM0lUMVZSMjhXSlBvYkJ1WnlrMEVCSFZMM3RXRGk?oc=5",
+        "source": "The Economist",
+        "published": "Wed, 30 Dec 2026 12:22:42 GMT"
       }
     ],
     "Sports": [
       {
-        "title": "Ben Langley named Head of Sports Science and Medicine at BCCI CoE - Cricbuzz",
-        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZnNLOEhVZGZhM1RwVXFFb1BvS0hxbkVmc29Db3JpT3VuWlJoNHVpR3MyRjhGQ0dNMFpWdGVMRFhacUtTUTM5NnJwRElxUmRNc1hIR090S0FzWG9yLXVqN25FcTRJUGY1bU1YOHN5U3Z1M1hhZDVvNEtSc3NFdC1vVm8xMC1qMHVIXy1ObUpRSDdNRkVIWDVHRlo5aDh6Q0pNV0UwUlllX2RtSkxaQkUxSWFWbU1kM2NaTXM2T1VKRQ?oc=5",
-        "source": "Cricbuzz",
-        "published": "Mon, 28 Dec 2026 15:54:29 GMT"
-      },
-      {
-        "title": "BBC Sports Personality of the Year 2026 – as it happened - The Guardian",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNN29qZndEMlQ4b3BqWXRudzdwZ3Y0N3NzdF9kckhtZDhFNGtlSVllT1lrT1lLeTc1SDVRLUVaTzRMQzRIM0hMSEJ3MDZraGxuTHp6bXphNmhVb1NLWlp4UTRoZU80czh3M1FkZTF5NWZpZEFFVVEwYUVWYnAySU5POVR4TjVJYUdKWmhRb2ZBOHlmLVcwdDl5dzZQWQ?oc=5",
+        "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos - The Guardian",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcmc4TU13b3FvZFJHV2t3c1N0RDNIblN0RlllUDdvdGsyYzlJVDhic05TUjVaU1MzSW1iTHZMaDZoZ3Q0NndsLVcyd01Kb1ZOdUxqZVZ5c2p0S2k5aTQ1dEtvZ2w3U2YwMFdDSnh3V25hTjl6RVIteExsWkFWWDFQZXlHbnpsVk15Nmt1R01yVy0wWHNzVVRYNDRRdTEtSVhreVlueTVPX3RNSXZZYXRHMDBR?oc=5",
         "source": "The Guardian",
-        "published": "Sun, 13 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Anthony Davis trade: Winners and losers of the Warriors-Wizards blockbuster - Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPOTJRV2lvMVBZTVloblZkenBzTVNVa1pweVluUGc0djd4djRQR2JucVl0ZTA1TWVnTE9pVFppTEJYdXJjOWFEQTFLTTgzanItOGN0S3ZjbHdHbUl5S3dRTHZpR2x2QnUwSHIwMnpYWGp5SzdSMnh0dVlfeFotM1ZTcWlBMzZyX2hqMHh2MUlaT1N3MGIwRFd3VlRQcUVJRTF1T1Q3dmNJWm1nT2NHRUNEWWctRUhtSW9fWDc3eWl2UmRETkZB?oc=5",
-        "source": "Yahoo Sports",
-        "published": "Wed, 30 Dec 2026 02:59:00 GMT"
-      },
-      {
-        "title": "Coastal sports championship to be held across 608 villages in TN, Puducherry - The New Indian Express",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0dvaFZVMFlyNm01Sm51WjE3am1EX1dTaC13YUJIMlQwaXloZllyRE5rbDdRWmlMZlRVbm8zc3Ixb1I0dWRXbGp6UVhuWllxS2NORTVjZjR3MEc0bGJQeGg5UDBxSkRHZFk1SDJBVGZ6UVBhSUJPak1mLUhSVVF6WDZCcHp0bU12MjV4QWNud3QyTGZGTUF3cFpGaDBBVlNCOUJ5RWhqdG1IVUlYMGgtQVVJOHl2LUVfUjVwNWxMMi1pMm1hTk1HQ0J2RER2QkM1TkxkUtIB4gFBVV95cUxNbF9HTHZ4c0lsTVcwTmhKT2tPYVdFTnJLajUxV20zYVdFMGFFUDJ1VllWemxhQ0hPSVBONDV4N1VJLTZsdTMwY2NVbFlfSElwS1ZibnhPcmpzSEJpLUlPODlFTXN4dXQ3U1czb0JZNlA2Q1E3bmlZb1JnRHNJeEptaUNNV1kxbUQ5d2lYY1J3bWJPWFZSVzZ3Sy05SE5vdHN0TktlaGI4Z281WXBhVjNSTUk1R01yWmg4Q1hJYXE5N0xNNzFQSTdNWlM0WTl4SmdJak41WHJXRGpyaU5JRWNCMVJn?oc=5",
-        "source": "The New Indian Express",
-        "published": "Wed, 30 Dec 2026 05:08:11 GMT"
+        "published": "Wed, 30 Dec 2026 19:15:00 GMT"
       },
       {
         "title": "Trump will sign the college sports bill into law at the White House on Monday - AP News",
         "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVGZNQ2FaMFV3ZG4yMHZsdGJwS2U3V19fUk1WV0lJMFMxWkpoOVUwWDczZ2ZjUjNvU0NGRnRpQ2hEM2JuU2daMFdFQWt5STk3VnNiQjl3M29lYnlQMEx6aThoaFhmX2xtNjVCS1M2YWliS1hQZm9tRXl6cnN3Q0VDaFdaRm4ycGFVUmEzUmowYmVvQVVnWXlIZktLU0FSRjd4Wkp1ag?oc=5",
         "source": "AP News",
         "published": "Wed, 30 Dec 2026 02:06:00 GMT"
+      },
+      {
+        "title": "President Droupadi Murmu to inaugurate 25th Janjati National Sports Competition in Bhubaneswar today - News On AIR",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVU9kd2RCQTlMTnprQktDaGtmSUR3THNLWWY4anRQMHZoS29LTWc4bzZYelI1Z3docV8yeER4LVBSMmRCdHFDYk1XNm5HeVhBUE9oRWZ5MVpsc1VVRllXb1UyTTdLdUhMQ3VtNGZVaVdrNXN1YnMydXdQYVBkX1hFUkUySUVONEtJMlZkd21LMmtnbEFZYmp4T285MnN5TkJZYVJ1c2hVbllTcjR6RDc3MFdKNEpaQXJmWEYzQzZvSVJUSkpU?oc=5",
+        "source": "News On AIR",
+        "published": "Thu, 31 Dec 2026 02:08:00 GMT"
+      },
+      {
+        "title": "Bangladesh's sports minister backs India’s visit for U19 Women’s World Cup - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZHRoZGRRSVI5VXlSV2xCdEJnSlJ1eXdBOEFDMkV6U2JWZWw3aFVKOWx3eFd1NmxhcHlfV3Z0dlQyMFVBbFRyUUg2cFVYdFloRlJpWk1SMnpJMUE5MlZpRTRwTzVOb25lVjdNVDZWTHlLVnZLQXY1RGRRN04yVnZueXcyNU03NkdzaEFMSHZyLUl4Q0JVV19aZkF1Qjg1ZEh4RjdTWmhhWDZoT0lsS2xmeXhwWGtTMEpVVWRFSzhfMGszNWFNb2NV?oc=5",
+        "source": "Cricbuzz",
+        "published": "Tue, 29 Dec 2026 12:20:41 GMT"
+      },
+      {
+        "title": "England could move Joe Root to No 3 for deciding Test match vs South Africa with Harry Brook jumping up to No 4 - Sky Sports",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPSEpveWZtT29lVmlSMjBsUU5kWXdLaVNiUG5tNkRteWxjZ3QwRW9lOFRpWnJSbS1ZTFgtcVp3T3l5Unp0anh2R1pySjgwQlVvV1JmOEZtbXlnZDhYWlNZenhaR3R6eDBLZl9KV21FOGJ2b0hid3lWTExqeXJhN1h4aUZ1YWJsOWJpQWZubWFuamxjNlM4bVk0TTVwQldsMmxsOUE0Tnd0aS02RlIxMjdBcnNrWldrdmJHdGp5MEhVbVYzajlBQzZRNVdfRy1qZEtPbnIxVFN6N0Y1aXZyMENaYzVrUjVqRE9FLXdvU1ZPLUE?oc=5",
+        "source": "Sky Sports",
+        "published": "Thu, 31 Dec 2026 00:06:32 GMT"
       }
     ],
     "Finance": [
       {
-        "title": "Global Salon: Securitization Finds New Frontiers - Global Finance Magazine",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeDlFZDRBekFVNzUxUXVreUx0OGZ6TVdxbFhqX2hjUjVpaEgtanBBRlJDZDJES1FPWmZISUtDUkJqekFZcU42clZ0ekY0MExKZ0JRbW5kajl5bXRZeFRpTllhcVEtdGhfS2g0Z1RvNmR5OURrMTZ4WFRVeUl4MkNlVHMyZUtvcWZ0a2QwWEJsS09TaWZoWVFWZ3c5LTNORjhfamc?oc=5",
+        "title": "Gulf Private Credit Gains Ground Amid Regional Turmoil - Global Finance Magazine",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOM082dVBQZFZXZnQzRUNMUVRlQWJZU0tXaTczN1RtTm1LSzU4aVhfWUJDSWlETlpYRGZ2TVZvRzJjRjBuYnRCZENYWGloMGwya1RoRENqZXp0am9OcUJXaXFxaDA0WS01RkVuZlNGT0NJUnV2c3FHUnhLTngwNVMzS0lySW1TTXZyYkF4bE5iT2E1Zw?oc=5",
         "source": "Global Finance Magazine",
-        "published": "Wed, 30 Dec 2026 06:00:00 GMT"
+        "published": "Thu, 31 Dec 2026 06:00:00 GMT"
       },
       {
-        "title": "Ashok Leyland Share Price Moves Higher After Hinduja Leyland Finance Merger with NDL Ventures Takes Effect - Kotak Neo",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPOWlYNkk5UUszTXRVZWtBY2dsWlNCRFlpN1REbnBrYjVZNHUtN3RTUlYwblEwc2p3VkZPeExoR1huUnRiN2ZYZTdTTHZBcUVLNi13azBDbTVDRWlBU0FpTDRJS1BwU1NOaGxyQmJtNi0wazlXNDFhc2ZkX2t4WEd3VHk4Y3B5S2VIdEVrVWJERVhKTHpKRU9ZbHV2aGNoaGptSkVxYzRUcGpPX0JiMU8tT2JRWnN3LWlfZ3F5dlJsS3JnWUlmanVFbHZvMGU5TXUzOXE4QUxhYWdlNUU?oc=5",
-        "source": "Kotak Neo",
-        "published": "Wed, 30 Dec 2026 05:54:58 GMT"
+        "title": "Which stock markets did best in 2026? - The Economist",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZlBqdmJtcDhrUVdRZHdCa1JYY1dHcm1vVldlY0MtdmI5cUxkQ1MzMzNoV2ZCUlF5NGk1MnFmY2NBbjRtM3VRbTZrNUhlbHdZTXcxUzRZZlRoclVuazg4dlZtREtfUEpaX3hDMDYyTS00a18zbDNmMExyN2NaSEYtTUFKQkVDaUg1aG1RWFNoSEVPaGZRYUd4SThKSQ?oc=5",
+        "source": "The Economist",
+        "published": "Wed, 30 Dec 2026 11:20:53 GMT"
       },
       {
-        "title": "Asian Stocks Mixed Amid Light Trading Ahead of Fed Minutes - WSJ",
-        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPQzRVLXp4b0QzR3hfUHlKR2ZDZGFBV1BhbF9vblRjbDF3NHhSZl9TY1oyWUYtQVFLZUlPN3ZCOXRfN0dXX3AtWkkzV0lSWjVRTXFHU1pUQzB2Q3ZmNy1tNm9wOFhlNFU5bi1IcG1VOXJLWm5hMmJHVEo0aS02d3BZSmJ6cl9jZUcySWNQX2xfU1g0WU9sZ2xtU1dZMDhjdHhJX1otdQ?oc=5",
-        "source": "WSJ",
-        "published": "Wed, 30 Dec 2026 06:09:00 GMT"
+        "title": "Asian Stocks Decline, Brent Rallies on Iran Report: Markets Wrap - Bloomberg.com",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTVpucy1uMWxGRkFKOWg5QlRoN1hteWhaakMwTFZlYjN0b2J4YUcwQVppSlp0Z2pSVFBKejdXX1lYc1VfNERyUWZ4cW12YWMxU1dIeDduRnNaTVdOQndsRVlGNk01NzF4a1F6NFk0LWdUT3dLOFpPMUlxY1QzVUMybFNMMUpPU09JSVk2dk11UHV6aWVE?oc=5",
+        "source": "Bloomberg.com",
+        "published": "Thu, 31 Dec 2026 07:05:00 GMT"
+      },
+      {
+        "title": "Markets in 2026: Bombs, bonds and bots - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54Z0pIOVdzYjJmaVJvVWxDUmdvSjRBbDhkR0MzQ0Z0dnJnNlE5MW9NajhHYUNPOTJXaTl0YjhyU3NnbmNjd3JxRmkxTXJGRURVWXRYRUFrdEc2Y2pHa0x6aWFxdkJVem5XUHFkYkhLVV9CcjVNNVBmdEtEWQ?oc=5",
+        "source": "Reuters",
+        "published": "Wed, 30 Dec 2026 18:55:46 GMT"
       },
       {
         "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India - CNBC",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSHBHWE02cWczdWN2SngwWWRGMjBYdGlRQ2VRcWxwcUxnZWFZQ1BOdmZOSHN1R0t1NWFPMldIdXVNaWNFbHZfUXJGdHJEakxoQWJLY19oRjJzdHdpRzRqOGw4UUY3R29GWHJ0Vkd1ZS1DSzd2clktVEk5X0lvdHdrMkJYbE9lUGJOS3phdS1rRS1tZ0VBRmx30gGcAUFVX3lxTE5nV3lDU1dkbU5Wc1ZfUHZXX2NZYko2bndwOEotdXJYdDRjaHhpQUFsUnFBVkxDV0JERkNZWUJzcHNWbUp2bUpLODdDTmJvbldVUUxiUERpbldCOXByWXZna1BIUVRRT1diR1NZbUdEYmM0MVhNZlUtRm1wNWMzcy16N2xxMzhvQkY0NTZoSTZWeUdiSUhCSW1FRjYydw?oc=5",
         "source": "CNBC",
         "published": "Mon, 28 Dec 2026 19:13:57 GMT"
-      },
-      {
-        "title": "Markets remain polarised in CY26: Mid, smallcaps surge while largcaps lag - Business Standard",
-        "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYmplYTYxQkRHckYyZUExZU9TNVE5QmM4VTNseHYyNTFpUkx0c2hla2RZbHNRYXMtc3ljMHU4S0JsVUZQSVJmUjkyQlpoUmlIS3lsXzF4U3VLQWpFbWlqOEg3SE9kS1ZiRjVZUmg1dmlMSnBFVTk5YjdjTVBwUlAzazdlRC1yQ2lXNEFocWY5UVZmTGVDaVZ0WmtWMTVITkdDb0ZGc1N0a3pDQjJSX2pvSXJSenB4SGdOYzgzcXFYNDdRUWRid3VNb1BTSXhOb2NXN2N4QdIB2gFBVV95cUxNd0RNQVVGNjVHY0N3R0lYLW5JcmpqaWNXdlZQeEsxS0NIajVMRy16Qnlab3BIa3gxLVFfUEFtTEpWZEY5MUtHVWQ4UzZ5SF9CUmQtbzhjUDFhTkg5cE1PV3lRQ2dJVHlTRGotX21hVGdqQ09QNENrXzBqZS1nazFZZFJrbGJsWmlrUjk2Rk1MTl9ST3Jtb0tMQU1wYUo4dlBjaWZxSURZSkgxLU1ramFvWlo3eDdRejhhRHRVLWVOYm1hT0JadDBleS12dEQ4YmsweV9Xc0JSdXVhUQ?oc=5",
-        "source": "Business Standard",
-        "published": "Wed, 30 Dec 2026 03:34:43 GMT"
       }
     ],
     "World Politics": [
+      {
+        "title": "US midterms to Nepal polls: The political turning points of 2026 worldwide - Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRjJ6ZXhncmFaTjFnNEViNFRxNnlISkRMdWZ2clB1SFE5d3RNMkp1OTBEcFJzX2paOHJxUDMxM2FxZlZKdFBMajc5bU5WcE1yYWl1ak40ejVfYzlFbmVDLURFcHZqYUpDZmhCOU85R1BLVXpMNzRkUWZRa1IwbEVRYW1uck5WMUZpNVVEakxoVExRajBpXzNkWjRyOV9DbUtLWkw3YmlNNGtjUWFKOGV4V1lTeUlfRHVqc2F0OG51djNlcldDOHgxSzJfc9IB0AFBVV95cUxPRV94SlRRZTZWM2JvVzgtd0ZPdFlPOU9la2NVZW1fSzJDbGxNNTR3NTZNVFpobFhPZ1VJdE8xbXl1U2dnLVI5d1J3YXhMT1BZRnU0b1U4N1FYRlpyTWtHYnM5U0JCVHdEa1VBQks3VVJKU3Y0UllIeXJ4MjZteFRyVXYtU012azFuaFhGZFBSQzAtR0VFWGRiVkNsUnNmaDQzc1hWQ2xpbms4aWhBWHR2Tnk3d0d6TUFmbEh4WjRncXA0RUpkSndYMUF0ZUxIZ1ZD?oc=5",
+        "source": "Business Standard",
+        "published": "Thu, 31 Dec 2026 04:00:00 GMT"
+      },
       {
         "title": "The Geopolitical Entanglements of Trans-Boundary Water Conflicts in South Asia - E-International Relations",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11N1AweWdKeWdpSHZEN3lZOFpuN1B4YVVRV09lb0RTVEpCQkg4dUtqMWdxSHlSZjdST19tMnBfRWdZR1VXNERoWVh2UmgzcXBNNnlQR1RLakpqMkhMczFIY1JvNl9RZ00?oc=5",
@@ -105,124 +111,118 @@
         "published": "Wed, 30 Dec 2026 06:19:31 GMT"
       },
       {
-        "title": "The Honeymoon Is Already Over for Latin America’s Right - World Politics Review",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSTRxeDN4MlFWTm13Q2o3dmRSZFdOcEJQLW9VSTBQT0d6SUxNenBOUUx2Y2lNWG9ReTZ6STVhVGY0ZmtXYk5tZklqbjlMcTZqLU5RU2ZnejcxeVBwTWpFajJ3dDh6NFdQdXE4UC1uU052aEE3N21SS192ZDY2MVo1dA?oc=5",
-        "source": "World Politics Review",
-        "published": "Mon, 28 Dec 2026 13:49:05 GMT"
+        "title": "From Washington to Beijing, from Tehran to Kyiv: World politics in 2026 - TodayPress.tv",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2E2clRCdVVfUWg2RXY1WlItTnZzZExpVVdEM0pfUHZwYTRvMHZzX0NfemFMaW14YUVCd1hsZnZKRExNempobWZXQlFwYXh5eTZBVGU3RFgxOTFRc3dkQUoyLVNNZWwwcjFEbjRnZ3BYejByUHo5dzgzWG84M09VTTFUMmgwQ004SklHLWVkaGRSeUZ6cVVQcFI0OVNmN0MwR1pITWRn?oc=5",
+        "source": "TodayPress.tv",
+        "published": "Wed, 30 Dec 2026 19:16:33 GMT"
       },
       {
-        "title": "Trump is unique in undermining the sources of the U.S.'s global strength, scholars say - NPR",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVUwwLWVsaWlqMjZ0aGM4N1hlWnJsNEtKSDJjSTZxaXRDRnZIT1dwVUxHWlF5cVBVM1NJQ2Y2UkVSSFE5M3YydGZ0LWVya3lZOUwxbXNaTzVuemVtQVh0TGdtSXlIUDlBZUpkNUx3VmNtcXNZa01sZTJpbHQ3SlVRbm9WWWI3OG5zZDUxTENaWUg5bGFSV2wwZENYUjI4cWktU1NoLUFHV2FLTW1MdVN2aFV5dmI1N2lwZ1NhVkZidjhQV0hjbzE1Tw?oc=5",
-        "source": "NPR",
-        "published": "Tue, 29 Dec 2026 22:10:55 GMT"
+        "title": "From Historical Memory to Deterrence: Türkiye-Qatar Relations - Politics Today",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdWpXT1UyTmQzUHhxd3RIV0U2blp6emNPVW1MVm5BWk1taXc4TG5VQ2lBMlNtbkVTZjRUaDFveEZiUG1iNGRKdml2Yy1kVjhrUWQwdGxEUGdycmkycDBMSWFzTGtxRWpoQnk1NWE5MGFRLXV5UlEwdjc5aU0wVTFGNXltWXhweWRjR0xKNFJtbw?oc=5",
+        "source": "Politics Today",
+        "published": "Wed, 30 Dec 2026 08:55:00 GMT"
       },
       {
-        "title": "Trump hails ‘extremely good’ Cuba talks as world warns against more strikes - The Japan Times",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ012RnlPT3ZsUFpDTjZKMG1PRDRlZ1laRjBPUHJXVlplMXZhYk8ydng2RlU0XzZJVFlaUFVWcnlsNFBJWHU3YUZsSHMxbkNFNVN2N1JlWFptY3A0N1hqTU1PRmUtTTZGY1RoV1Z1S2Qtb2RKXzhLQlJGbnMwRzl2M1NpVlFRYjMwTUNKRmR3?oc=5",
-        "source": "The Japan Times",
-        "published": "Wed, 30 Dec 2026 02:31:00 GMT"
-      },
-      {
-        "title": "How spy chiefs see world in 2027 | Daily Sabah - Daily Sabah",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcEtFbnZRV2tyVU1RamE4Ylg1YzdkcGduQXcxVFk4dGZfcGwwRE45M2N1TjhPdnBpaHA1NkRPUk5pSjVnTG9LYlAyaGVlOG1ScHFGNm83NE9GcU9zOFdoT2UtckJfeWhEZjExUF85U0VDNmF1NmI4ZTBaU3hlYUxzWNIBhgFBVV95cUxQWGxYaWNvaW9GZXNab2NnN0lDd1NEV2VzTFVOelB0ekg4M1VoLWtvczN5bFE5bmdrVjdTSEMzZWxxR0NETjBZLTdGdGtqWVdCaThhR1VRSGtlQmRVWXE3dmdaczViMHEwQUluQzhnQnFRdGE2MUQ0X0VDeTVzT1FKU1doQWROQQ?oc=5",
-        "source": "Daily Sabah",
-        "published": "Mon, 28 Dec 2026 21:05:00 GMT"
+        "title": "What happens to diplomacy when the world no longer agree - Herald.co.zw",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONE0tLVRhZVlxckhCbl9FOGpfUGhTSmRoWC1FVFRVUDFlMDlNZjRSdml0X1hZdUdQQXROcm0yVTZaTFJ4OF9zLWVpb0J6MVJCYjRORzJjNVVrVXdmakEwN051MnZBWGNYNmxranh1bkp5OUJzcFlPQmU2SmdrSS1YNlNxODJXZlhBNXhqOFdIZkhudw?oc=5",
+        "source": "Herald.co.zw",
+        "published": "Thu, 31 Dec 2026 01:44:57 GMT"
       }
     ],
     "India": [
       {
-        "title": "Believer’s Dilemma — a two-volume life of India’s first Hindu nationalist PM - Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVllFRkpCX1dURGNWUFNfVG1WVUhRdDBqekY4MVRjN1BOcWFJQlc4ZWFySFBvbE13WE5JMHhJOFkwVUx4Q21HNm1vWV9DUm1sTFVlZVZQM09tSlc3alJPdTYxTlZkVGxNSHk4RkxnOGhjeUZFWnJTX1pHa2hjY1B3V0JMU3o?oc=5",
-        "source": "Financial Times",
-        "published": "Tue, 29 Dec 2026 05:00:03 GMT"
+        "title": "Maldives President's 'Anti-India' Aide Denied Entry, Centre 'Looking Into It' - NDTV",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5",
+        "source": "NDTV",
+        "published": "Wed, 30 Dec 2026 03:21:06 GMT"
       },
       {
-        "title": "Indian Condom Maker Erases $1.4 Billion on Derivatives Debut - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSDZpalRybU51azBFbmpBYzhBTGdCS2drSXFCLTlBOG0yR3U3TDNYamRZRV9ucjhvdnIxejBzWDJPYVVTNHNKQUJySXJLMWJIWjhzeDBsSTlpT1VuV2lVYlh4b1ViUWhmUldGUjRoUV93aV8tNkRsVWlnT1E1aVR4eFRPLVdBZ0U4RldkdzBNb1F0NzNSc1IyeGR1UVliRjZuM1lBNFJmQmpqd2daTHpGRGlfckFnVFFrbjNV?oc=5",
-        "source": "Bloomberg.com",
-        "published": "Wed, 30 Dec 2026 07:19:00 GMT"
+        "title": "India's internet shutdowns: A state of emergency becoming routine - Frontline Magazine",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcW9Cam5SX2Y3eHliaVctQkduMm4xZjZLLVdjNV9JSlRUeUpqTFVMRlZUUkcyUUhKUTdBMTFkbnZhWHo4WGZJd0hRSkFqTERSM3pmZnJ4V2syd0dFRnhSTFhaWmEzRTgzNmpsdnh6azVNdWg3TGdTdzdlWFl1RlZSbG9oU0J6dTMzMlNkV29VeU94Qzg0VmQyR0lLT2hfU1FMTFZfSjlRZFZ4WTh5UkE?oc=5",
+        "source": "Frontline Magazine",
+        "published": "Thu, 31 Dec 2026 07:13:37 GMT"
       },
       {
-        "title": "PM Modi describes 2026 as ‘year India delivered’, sets tone for new year - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVXFua0RYSHZSQWh3QWZrQksyZXZqVU9MOWdIMmg4RjlWbFNsZDllQjdlZG9nQTU2WlBXcmRENlE4bmJiMlYzUXVPQzd6U2JNbFZKS015UzV0ajJJRUJpakx0ZVItQmY4NnJQRU1GZGE5Y3AzZG1sV3FlVU1lM01JVlBlaXlrc2hhSTA1S1lpZTNlU3habmpZZjdEQXRKWC1SeGNvTk81a3hmZnhoTmNYQmJld0h3aW1GYjFoamljUDVrbVFLSm9J0gHOAUFVX3lxTE1POWduemhsOFNzQVRTNTByR2VJMlRidzBUcEktSlBCenBOZnZfbzVMRW11NUdSMlVaU2VBV0Zaclo5Z3RzQUZRcnR6N0JPNi16ekE5RUZRalZIX09RMDlSY1RlN3daVUI4SmVYT1lHSmx5YWxlZXVVemZ0VDBiUEduWHUzTzFFeDNUU09HczhsZDd4bDNCSDRlVzRUZEZPSzV0OHBxbVZsM0xnUjBka2NsVG9wWUdzbnpXNy11X0l1NVpzVkpSRl9zSWlub1ZR?oc=5",
+        "title": "Former Maldivian President expresses concern over Maldivian Human Rights Commission’s statement on official denied entry into India - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOeHQ5R0dncGpDUXA1TG85REhoRngxckV2M0VjUmw0NXRjVUUxaXJfVlRvZEE1am0zUFV4UlgxdjRFMXhjYlhWVkVvZG0taDNWRWlZcDF6LXRzY1NtdWFUMHpNWUdjbHM4ZEx0SF9WeXNZV3g5dWFlSXM3X2pUNnpTUDBRb2tYaEhZT251MjEzRF93SkNXVWl6Z3ZQWjlOOW1qNTFOZ1UzTXBQb3ZZTVpNcmxsWURvWDZNbEdCR0lPNU5xdVo4V1B0YS1CcUM4VWNwOWxxTmtIWnpqTkNzWVNra2hKR21Ick1Ba3B4Ul9ZR2xOZEJBY0dpV05fYmFoWDZWdlp3MndhWWxlRGdwRWhVWU9Ub3dUNlNMbERSbHVKY9IBpgJBVV95cUxQb01pR2I4R0FTYUJLNFBjejUyVlQxUDVVeUFHeUJPM0J5VXQ0ME4xZ29KYU1UdWJTaFQ3UnA3TzI1eExMeXVDd2xhN0J5c3BtX3hwa3lGeGpPX196UzlRNTcwczNlUlE4VnMybXRsYlFpQWM4QjdLckZFN3k4MnZxbUJIVXZSY0VHWW9mN3NYRXctc3pXbE10ZGpPV0dTdmg1ZTM0MnpBUVZ0N1JuSm1MTkhGQ2MwV2hBWDZlSURmck50NEtuUDNlVV9RWHUtcXIzMUIwSWxsVnc2RHNQVm1LXzRhNmFnaXNiN1N3VExGQ05JODNxTkItcnZWWHpocTE2LWs2T3JxV2FsTTl4YzJUekhjd0ZNSmZtN3RlNmxYTzFDSXNJTGc?oc=5",
         "source": "The Hindu",
-        "published": "Wed, 30 Dec 2026 07:19:15 GMT"
+        "published": "Thu, 31 Dec 2026 07:10:41 GMT"
       },
       {
-        "title": "Tata and TVS disputes expose power struggles in corporate India - BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kSWpuX09wb3cxZEhLNTFYbHhmNnY4S3BFQ3dmcDhhNHNKWFFaaV9LYTNFUzdIVHItSDNIT2FQRWFRY2ZLM2RjRzloRUJhTTJncW1xdWFyUzNnbG8?oc=5",
-        "source": "BBC",
-        "published": "Wed, 30 Dec 2026 01:40:10 GMT"
-      },
-      {
-        "title": "Bangladesh's sports minister backs India’s visit for U19 Women’s World Cup - Cricbuzz",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeFdTS2tWS2JISlRTWHdiWVA0dnlzeU82VVp6Tm4tc1lNUXB0cS1VM05YZFJ3cTUwaDF0QnRFZUJHZ0tWeU9LYVczMlpRSzhlWGlKNTh0NnJiR0RNRkc5UnRwallBejd4Z1gwUGp6VUVZUDM1U0REay1xY3RTVzR3X0NHclZNQm84dFcxVm9PQlpuaG1GdnBWZVNMblZSN0NvcFBIYUVzT1FCR0FqMEV0UnBwdm5fOWM?oc=5",
+        "title": "RSAW vs INDW, 3rd T20I, India Women tour of South Africa, 2026 - Live Stream - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZmVDRE1WYjk3eDJqenBtaTBNUFVOTG55dV9tMzNtWUF0TkdtOXVrUVR1bS1XeVc3RDlZdDNlMmFWOTkwU3pUWU5lYlpCOXpiMmtnR2tFUk1qUjRUVUVTem5wNm1GaXpGN0t0OHZhZ2xMQzEyQjA5QjAyblhqMUhxNlBqdEl2Qk5qaWp4OUpsT1ItaUIyOGpKT3R0ZVkyX2dwb2tMOWR3ZzVDaVpMZEVkZg?oc=5",
         "source": "Cricbuzz",
-        "published": "Tue, 29 Dec 2026 12:20:41 GMT"
+        "published": "Wed, 30 Dec 2026 15:33:49 GMT"
+      },
+      {
+        "title": "Sekhukhune, Luus star as South Africa clinch T20I series against India - Cricbuzz",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNalNvaERocjlOelJjaXdpUWVJb0trWjRSa043bV9vbDNoQ3JTc2dfQnc0MlF3czRGVXBoRUpPWURCMWRQZldzcHQxVHJjYWV3VlJTeDhLTk1pMzNxa3hzYkNZelJNU0lSdXFGc0RmeWRaY1lhTXZfdWYycUNyaHc4Z2ExVm9hUzM4dXg4R210cE5mYk5LMy1oVzRqekVTRm1MSUpPNlJ2U1ptODd6RjhjbFdmQk8?oc=5",
+        "source": "Cricbuzz",
+        "published": "Thu, 31 Dec 2026 06:05:27 GMT"
       }
     ],
     "Andhra Pradesh (English)": [
       {
-        "title": "Maoist arms manufacturing unit busted in forest in Polavaram district of Andhra Pradesh - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPWjd4SDRpaUl4QWNEWUQwaDhnN3Q0R0JnYWRCalptdUROSjR3dXEtVlpYamFiVklBWGItMHRIVTRKa25UallReDNRS0RjT1dxLV9mTjhoU2t2ZUgwUUtvanlZSDhXQ3h5YkNoNmRvQUNzWmhyOUdSS2lfV2lXWElmbjZRcTdpN3Z6QjZvMU1uY3U2TVRSR0hmR3ROSHpKTUtrUG0xWjFaYWJFMUF6enJpN1RZclVLTFplMVl0NGJRVHJVeHRWajB2NkZsOUotVU1jQS1ZUHh1dmJ4Z2p0R3N1QVUwU0NSbHVybExEQ0dBek5pZHfSAfoBQVVfeXFMTkliWUFvbkZDYU96bHk2RlNPSE9PODduWG14dTh5SmNhd1Q4M1d4VUtPRm1GM2p4eW9OYkFMYmI4aXQ3dkFpSHRZTGw3MTB1bE00V3VUTWVQMThhMmJMMUMwVUhOSjc5bmZQakZWMDZJNDduZzRLOW44YmkwZXhnWjJjV1NfNTRyZlRKWVVnRGZMYUlyRG52eUdmeXNwUTIyaFk1c19tNEdha0U4bUQ2cENrNHptZTY4c3hCQ0Y5ejVVWklCUVhLODVBT2RZRjVISmtadTYxOXFVSmpfUHJqRlo2dTlNWU5ZZEdvdTZWXzBudkF0NTdUcVF5Zw?oc=5",
-        "source": "The Hindu",
-        "published": "Wed, 30 Dec 2026 07:26:11 GMT"
+        "title": "Railways upgrades Renigunta Junction in Andhra Pradesh to ease congestion on Chennai-Mumbai, Kerala-Delhi routes - The Indian Express",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVENZSFVuZ3dZSi1WcTNMVjNZNjFUT3o4ek81Z0RWWndUa3pJR3c2a0t1S2dBTF9BUWRaYlM2Q29CVWhVLXQ0YnBkTk5wSlRsM19RMTNVOFB6THhTTlpwdHRTVV9BWjNNY3lyZ1Y0aXNYdjJMbDY5WU1VUl8tdm5YNkZKb3hVb3U1b2p4S3FYbXFyY09uX1hLSFZtWTZSc0dWZnfSAagBQVVfeXFMT01ZSDdzSWR3VUJCR2ZzSGJzb1d4S3pHNzhfakdxb2d1THZ0RnVGSndjRXlwWS1SdHY2d3VqWTJuZEczSzZZZzg5UmJnc1R1X3pfemtGMWZNRFFVaV9kcFhkNk91TUo0dWN2VEc5Nk50c19tZFZwOVNmV2VONHpGUUpoWi0yUllZSks2QmZPUEowLWRSMUI2VThWSWI1MEtVbE9hVEMtSmdG?oc=5",
+        "source": "The Indian Express",
+        "published": "Wed, 30 Dec 2026 04:25:36 GMT"
       },
       {
-        "title": "Maoist arms manufacturing unit busted in Andhra’s forest; weapons, equipment seized - ThePrint",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ3RJbktrYVVnU0xNclZZZHp1UHBrM0xnVkI3WDlFVzJBSGJycEdlVXdNeWRJNGdsNWszZDFBSXV1YjNkTWs1NnB0WnhoRl9wdFpaNFdyTWVMbFFPaU13QnVlSjdRcVpfQ0FhMUlqUzVjMkNmOTQyeTQ0NUdkb2doV2xqUE9kdHdnN1ljMko0dUdKR3VtbTVMWTVrM3BQb01DZ2F1enZrdE96SXgxbTBBckxNRUlhQdIBuwFBVV95cUxPYkJsVDdiRWF0WmY3QXVJQUVWU1V3bVhNeXI1VGs3ZjNuNWtaY3pIdlJkVUNmSGpPRE9wcUJzWDFtNUZRalRXUFdhTWpfbWtqSkx5bVFCdk9ORGNQNTRURjlIWlBCXy1FbXlTakpRMHFNdWtiNlhVNS1WdGtVUFJaVWplQ1JpYy1IRENSNnhwazE1UVZDMllCLUl2ZjFENGQ2M2ZxUXBscTVXTlBrSTJjampXcTZ1U2dwQVJ3?oc=5",
+        "title": "Crime falls 12% in Kurnool district in 2026; murders rise by nearly 38% - The Hindu",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTGJidW9feVZtNnVKWUtUazRUX2MwVWxfbHBRelNmbk12T0tHeXZkdFZqTFVnSlBpRzdKUWdsaVRJeHhnZXEzMTQtVjRjODJHS3dRQk5RbGV5MXgxMjZwTGFGWTdsQmVOVjNTdk9SNF9DcGVBRUZabkdKOHBzRm96OFREVHhlbjNiemtWa2QzYU5QbXdWZTkzRFc5Y0x2Mm5aMnhoQ3ozOXd4a1k5ZmxKc3J5ODRfNU53NUVia2sxdUc2ZnJoa2JsSV9PdjdZMmYxM1hLSnZ1bHNzUdIB4AFBVV95cUxOcUlXbUJDSUtDOHcxc1ZyNWlPSlNyWXkwQ3ZTamlYTi1YaWEzU1hmTWRSYlZCTFFFeWI0TlVINmtpbUZyTWwzcno1WFZkcVNjR3VIckVPNnZTRzZCTkZHd2NiRmZsRGQ5dTB1ang1TDc3b3FnOWo3VmdPcUVNRWphc29Dai1iNGtLdlVNQ0g4V2NSUUtNSkFCeFp5Zkd2LXhGZS1uNnlNcGltTVp4VC1NbjRDMkhuV0hmalRHdF9TUjFjM1U0OGIxTnVQd2RFdWFJWkNhTGN2SFRjbU16Tlkycg?oc=5",
+        "source": "The Hindu",
+        "published": "Thu, 31 Dec 2026 07:30:38 GMT"
+      },
+      {
+        "title": "Andhra Pradesh student found murdered in JNU hostel, 20-year-old roommate held - The News Minute",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRWNhbDVMSnBZODc5OFkzcDJISzlFN1RiQTBrY0dKLUZqRHV5dmFlMnZ5TzlyNkdMRXNVVUFYRzdKemxHWGRTQlNMZTJVd1Z1RHhwd2p0ajBmWDZKRlhZWHlBOGZGQ3I1YW5hSk1YQVJESEdXRnhKeDZwSEhXbHlvODY2MGhwSDc2Rlc4M0JHUlBYUnpMQVY5NnByT2hYS1NtN3hTZ2ZVYVdESkl4S1hielU5V3JWUWpkTy02RkNlUQ?oc=5",
+        "source": "The News Minute",
+        "published": "Thu, 31 Dec 2026 05:21:31 GMT"
+      },
+      {
+        "title": "Andhra CM orders comprehensive probe into Telugu student’s death at JNU - ThePrint",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbVFkVjdacmc4NlRvWDhJT0Eyc3VRVV9jSVBFdWo0bTRUQXM4M2ZrZzJTTmJBbVVoQkl1czU3eG9DLWMxbVMxS2dqTUdFWlRrSmFUai1FMkc1dnhwMUluMUNONWtRYjROdERYWE9QeXg3Qkd0ekhwUG1WNDIwN2lXeUdPMGMzNG1wQU01SlA4ZWRSSk81bEk2TGZnV0VVbnFqeDBwdXFnMnfSAa4BQVVfeXFMUDA0T0V6aGVCVmxyZ1hXaGc5bGFjRDlPSmV0eWo3eW8xTTk4SFpEajZTd2ZjalloN1J2UlBGYUFvNkc0ODJ5Ym0tUjJTNG03QXM1aGxDMXZSdVBUN1hzZ21vbHhReEFWLVBLdnA5LWJhVnVxbk5wOTNnWVp3TkoxWS1jZW44NWdxZnZhQ1IyU2JGNEppOE5HaWd1WXhWSFFUbEJnOEFuby1QMTVqSFZB?oc=5",
         "source": "ThePrint",
-        "published": "Wed, 30 Dec 2026 05:46:38 GMT"
+        "published": "Thu, 31 Dec 2026 06:46:10 GMT"
       },
       {
-        "title": "Maoist arms manufacturing unit busted in Andhra's forest weapons equipment seized - The Week",
-        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNb0tOT1NtUlBYaV9FRkZYYUctNU1Ua1JfcUg3OXRaTEZZNFZTOUd2X0R3Vm9SMTdHMGNCQVJpbWdDV0VwZUtycjFza0pyU1h2THNrQ0liS3U3RF9SLTZIS2pYbm11X05mQ3o3Mml0YlY4bjlmVk1sVEt6SUVEdHRBd09zdUdwMk9QQVY3di1zNjE4RFBWZl9LaldUVVlHeTFDX3BsX2JOa1ZFVUszc0xQYjh2Q1U5cUtoNlF3dTZ0bEU4QWtOcjZHZTh2ajFaMEpndnA3QmRpcy1MQdIB3wFBVV95cUxOV1hxbnh6WFZuVGtBbV85TkwxT1RnNXFDT2RIQUxzN1BibXIyY0lYMUZ5MHR4bXlrd0F3ZTc5aGhnb21EakNFZUtBd2p1OEZnSnQ2QWl6Z0c2NG1oWjN6R2NNS2V1aTBQemdYa3BpT0cwdzl6TVduVXp6czlLdlNlT01DTUF6TFAwR09NMG9saHkxX1RqdnE4RDJ0LWNVOW03NlptbzF3eFFRRms3XzYxbmFTQXF6aWJLTk1aYlBBQkNvMktfLUlINzI1MXlnUjBnUTJKS001TjZ1N2VjYWpv?oc=5",
-        "source": "The Week",
-        "published": "Wed, 30 Dec 2026 06:00:09 GMT"
-      },
-      {
-        "title": "Andhra CM asks officials to prepare six-month plan to prevent fodder shortage - ET Government",
-        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPX3BLV09UTjc3MjRkeHRrVThjR3dDenp1OG95alpZZWk2Q21mck9FX051NGt4TkVVcFRfa3ZsVkZ0ekM1YXFsMFNpdm9WRXdtZ2tQMWFESkMxZTdrSTJSemtJR0VaUDN4QjU4Vk45S1hYVzJBN3kxdC11RlRxTjFTS1YtdXIxVDZ1dnRjUlBmcTlNMEtiZUR2ZDFFNldjREZtbVBweVhNbURPYmVXd1JySlBGeWhDZ0RsRFplNHNKdmFjRlhXRWFhT1dYbkNQbXNjOWRwT1N0RjV2QXpzeExWaUNwNjYzUdIB6wFBVV95cUxQOXhHTDV3aXhETXBpbkI4cnMxY1lmZkZ5OTRZRHE2cDhkOUoxVEo2TmRycXBac0pzUEpJaWVWUjlvMXF3Tzg5VGRoRU02aHpCNUJ6SGNnTW9WNXJ5a3ZrSmhOb2t1THN6ZFU2YWVzYmRkT2o5MHVMWTZ0TXU4VlhOOGlXY0V0RmIxYlhoYWRpMldCRmVoQkQ3ZkpmVmtZYUdRNU82U2s4VDdqYjVFVm1PQV84VlRWQTl6b0lwMlVDeXBDSV91LXVQa1ZMMV9XaExqS0pPbjRPLXQtMHVZb2VqM0xHYnp1V1d4NFM4?oc=5",
-        "source": "ET Government",
-        "published": "Mon, 28 Dec 2026 17:02:49 GMT"
-      },
-      {
-        "title": "Andhra Pradesh CM bats for expansion of APSRTC cargo services to villages - The Hindu",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1NuaTVzVW5BTlVBQXRrVFJGMVVJZGVFODVqTjUtN1BDcUE2WGdjSHNMalJLZTlid201bGRzSWdyR3MzWEhPTHFMVkU1dUhQSnFuZG1PV05kbFlicjJ5ZmpSUWJhUXdLU3F0TTA2NWR3Y3dpRnFfR3dzaldQRjhNUWZ4eS1MSy1rTThjMWJZOGFVaGg0MVl2eUNfZnZpV0JtcjFwX0NmT1I5ZlgxTU5teWZkNjlIZldsTkZacVBVNmhWdGxiM3d4Z1A0TXRIM0RXWUY4NVJQSHIwems1Qk81N9IB5wFBVV95cUxObWlOWHc1eHNCdmREN3ZobFRoblBBM2ZaV2NSOFVNSHVKVDVnQ1ZNbVNkcnd1TEpBY0dUbEFuTjM5US1lR3VVb3VrRGFKX0FjSWptV2FkXy1RbnBVVmFGTEg0M0RHWVIxZklQNEVjdTdYMUFIX2ZlUk1LR21qU3loVVF3bERYRzFael9wTHJwcnFjSnZJWXBBWjNGc1ppTGFrcG9WM3dWeUxhWndqZ3dUb01xbHU4c3hqTzZHc1FIenVtbWpCZWlFdm5pWFRZS1M4SlFBR3V3QzVNRWRvWi1LQ3JQOGNjcjA?oc=5",
-        "source": "The Hindu",
-        "published": "Mon, 28 Dec 2026 23:17:08 GMT"
+        "title": "JNU BTech student from Andhra found dead in hostel, probe underway - Business Standard",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWERrNmpaQlBNYUVUWFE2d3duUGVxV2JyYWNoR3daYVczXzIxaFc4MExOOENlSjJFb3RHdFBtYXR4VUV1RURkRExRRXBtaHZSb2Y3eVlaMGItdm5IOGFCYzFtY3FVTDlKWmp2S0FJbnJYUFk5dVFhb2ZCTHdMeE1QMUxPRnhjenQ3T3FjeHRtRVR2WWtNOWpLMzh4d05haHp0N2pBNEg4WUkwencxdVFqVHdPMmhFdFBlTkVBNTNIczhmTWstaUp3d2Vyb3NSWlVVT3fSAdcBQVVfeXFMT1R1dUhZOHUyRzBjYTQxNDhfZjFpYmtfNG5saWNSSUxfcHVReGtxdlk5dHNUSFVTLUtfTDVMN0d4Y1N4Q0JNVkdXUHl6X2ZUdXZhckxQSU9vZmxBVUZLcEUxaWJ5SjA2Z0tHRkNCUDZwUGRjeVo5OEtfSjY5YmJJZDg5NVQyeHBGcnpQQy0wMnBHMlYxNm0yR2xkTDEtcjloOUlpd1F4Mkh0NmhEdzh6QWpFRTd4RGl1M3RuODNfQm5EeHpRLW1YcFlMLTk1SUU5dlR4X05zTEE?oc=5",
+        "source": "Business Standard",
+        "published": "Wed, 30 Dec 2026 14:11:58 GMT"
       }
     ],
     "Andhra Pradesh (Telugu)": [
       {
-        "title": "AP: న్యూఇయర్‌.. మద్యం విక్రయాల వేళల్లో సడలింపులు | - Eenadu",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBjdHJNLTVncS0zQUhhQmkxX2Nqd3VEN1lxaWtoYnBiQ3BFeGlhZWRZMXFrVEI1Nm1janJ3dkQ5cXFWZG9FM2tSYXl6TXFPWWVoWDdUS0NTbHQ5Zw?oc=5",
-        "source": "Eenadu",
-        "published": "Wed, 30 Dec 2026 05:24:02 GMT"
-      },
-      {
-        "title": "మందుబాబులకు గుడ్‌న్యూస్.. రేపు అర్ధరాత్రి 1 గంట వరకు మద్యం షాపులకు అనుమతి - Andhrajyothy",
-        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUi1KYlFxekEyWDl3SFhLeWpFWHNqR2VNZjBZVlR0VE40LXJhWlVsaGs4TG13ckxaM0pKbnNqRVlDRkxMci0za3BiTlVOclR0bDRSdTJtUGVXUGd1WkJ0MXhnN3NuZU5qelRqSEszSGgzcVZOMm1yVndfNVk2QnFhOV9oT2pRWVprTmprWHNpeWg0X296Nm9CQjFMUzU3REVaM0hXY0diWTJHdUhzV0RPTjlreDdQSzdhQnNRekxHb2x5alU?oc=5",
+        "title": "జేఎన్‌యూలో తెలుగు విద్యార్థి మృతి.. సీఎం చంద్రబాబు కీలక ఆదేశాలు - Andhrajyothy",
+        "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZkFsSVhtRE9VMHQ4TkFHSThpMlJhQ240SktzZ2RsWjdST3pfWmFfSk5IMmxqaWZUT3pjdGNYaXBKVWVONUo2bzlfR3k1RWtoa3YyQS1iTGFoT1BVRmxVOEpmd1otTk5ZaEFoS2ZGa3Z4TXJPellEWDVmYlExY2JDcGxYNy1yNEpKVUhmd1ZaYkp2Y1IxRmlpeDZZTk9kVE1UZXpLZWhraTZnTUpsczNENmpWalIzWjFNMkM2dDJ1OWZaMVVBTzFiLS0tOEVHNS1DdG5qOGlVZWJGSzFVMXMySUVjVkZPZw?oc=5",
         "source": "Andhrajyothy",
-        "published": "Wed, 30 Dec 2026 06:54:53 GMT"
+        "published": "Thu, 31 Dec 2026 06:01:33 GMT"
       },
       {
-        "title": "న్యూ ఇయర్ వేడుకలు.. మందుబాబులకు గుడ్‌న్యూస్! - Disha daily",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaWVWZlh6VmpfTXVkNHVlYlFzTTNjemZWZ08xc2FwQUwydVVfUWhsRXZnbXZ6VjdYQmdRYlZ5akV1LWpuOUhIaFAxUzAyWGtfam1qQXRSNk4wS0lEbDlXNllTR0FSWEZMUDJGUEI2RDB2Sjl0R3hqREpYRXcxUEtRWGVBOE5GYVNKYU9vUER3RUJ4UjhGdGpPZDM0M1NHUnBhZVVXWXlYek1VSzQ0cFZFbGpIUzc?oc=5",
-        "source": "Disha daily",
-        "published": "Wed, 30 Dec 2026 06:59:11 GMT"
+        "title": "JNU Student Death: ఢిల్లీ జవహర్‌లాల్ నెహ్రూ యూనివర్సిటీలో ఆంధ్రప్రదేశ్ విద్యార్థి రవి తేజ హత్య! - Samayam Telugu",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTU5Wc2lWdVctZW1OWE9KdVBqS3BUUThjUFktMEVZSkltaVl2LVNvMDFYMGhhUkVlMFpJeUF1REw2N25xQlU4aHpYdjZtMV9oT0s1VjI0V2FMeW13aWJQVHQ1dy1ORHY4dFZWak1tODhTalVwOFNES0NsN1c4ME9zdERYYW53dm5UWEE2Z3EtTUZNX2dUSlY4aXVjRW44b3JLSjhKQzdPWENSMXpGVy0xd0d0dGdoTG5OZlcwdlhoajRmTS15ZElicHJGS29Ed0VBWnJfeklvcXhDenpCdUVnMWZ4NkFEcktJcEpneXR4aDHSAfYBQVVfeXFMT2hJNmdJQU5wbVZ1bkRhWWZZUkt2YXZ0ODAwZldLNmFaN0c4YTdfb1NKN3JsRUpBbDY3OHYwSFdPRlp2REwxWjd2bXNkcExJcGlVcGZVcXd2R1d3TVdIN0lNOTd3ejVlUUd1ekZFNHFiSFMyTUpTOTNqbUJtSE1NOGdoUURBTldLRG44NFZlZEh6el9CZGI0WFhNTVRaalFnb1ZuZXlSU0pTRWtBcnRLakYxR053WDBITjJ1STc0Y2hTTlg3Z29XamVqTHFNYVNfYWRBTGpjdXNCMDJRaWpfZF92TFE2ZFhtODF1VU14U283NU5QR29n?oc=5",
+        "source": "Samayam Telugu",
+        "published": "Wed, 30 Dec 2026 10:06:40 GMT"
       },
       {
-        "title": "AP Students : ఏపీ విద్యార్థులకు గుడ్ న్యూస్.. స్కూల్‌కు వెళ్లేందుకు నెలకు రూ.600.. ఏడాదికి రూ.6వేలు.. అర్హులు వీళ్లే! - 10TV Telugu",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVjBfb1BPMjdzcjVfS0otX1VVbV9iS3dNRFNzYW1CYXQ2LWVFRk9iV1dXOTFhS1Y0N0dxUXRPbUFiSWFKS3RyYXl6Zng1dk1QdzE5VmhDYlRwZC1IV25wbUFLNkstQmlsVmduajZpMzR1WVpLeWRxSXFkTGF5SnhXZVRBVDBnS1lFQUE1NzFjdEVvOEdnd2x6TUxVeXFsczVzellWdldCb3lOMWNxaDRyakx3U3JMVUVGdkdNRNIBvAFBVV95cUxQVjBfb1BPMjdzcjVfS0otX1VVbV9iS3dNRFNzYW1CYXQ2LWVFRk9iV1dXOTFhS1Y0N0dxUXRPbUFiSWFKS3RyYXl6Zng1dk1QdzE5VmhDYlRwZC1IV25wbUFLNkstQmlsVmduajZpMzR1WVpLeWRxSXFkTGF5SnhXZVRBVDBnS1lFQUE1NzFjdEVvOEdnd2x6TUxVeXFsczVzellWdldCb3lOMWNxaDRyakx3U3JMVUVGdkdNRA?oc=5",
-        "source": "10TV Telugu",
-        "published": "Tue, 29 Dec 2026 10:08:11 GMT"
+        "title": "జేఎన్‌యూ హాస్టల్‌లో ఏపీ విద్యార్థి హత్య - Sakshi",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3RoZERhS0UtQmxFRTFFUGdhN0RILW04TWhRWlNYU2JBWkJPOEh6MW05NEFyRVJfVlZPYUFhSGJIUHlxNXZvTy1pR2pLRGZERUI3M0RQZnlpcDRYOTJfcHhqWmgyVzlWSnBYd213ejNhSXl3XzZsVmh5RW5Yang5Wjk0T1ZLOXQ5eF8tN00wQnVKdWhPUm9NUw?oc=5",
+        "source": "Sakshi",
+        "published": "Wed, 30 Dec 2026 23:00:00 GMT"
       },
       {
-        "title": "AP Students: ఏపీలోని విద్యార్థులకు భారీ గుడ్ న్యూస్.. ఒక్కొక్కరికీ రూ.6 వేల సాయం.. అర్హులు వీళ్లే.. - TV9 Telugu",
-        "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOZkZUTmxid1VwTUhWWGxIeVRiZDhGdXZtVllBLWF6bmwwbWl3WXBjdDI1OG9NSVRPQS1oOGpGcWFqendNT1J0akdUdmx3OUhGSUZ6cTRxNzFyU29XOWNsTzhjbFFGU215emRVUWFycnJhRHlwR0xTd0J4aW1SNDl6Z2h1VjFGRmN3eVpfMEtPNk5VS3F1WG1STllPaU9OUTRDWVhVZzYyRDJHRUFnX1pYT3M1Z1VNb0dTd2c2aXFGTVlkUmRZN21DQXFvckt4MV8xb0FlYThpUkxsZ3dHdEwxbDVHRE1UQUZmR1ktZ0tCUGgtYVhLU211RU8zaEVLRHFTY1o40gGIAkFVX3lxTE42eFI2OENIc09KUm14YTZZblp2Mk4yZzA5UlhiOGpmUXR1UXVQem9rTmppN214WDRRQ3NPVjRqR3lFLVFpdHFvbk1TdUYyOFNGQ2JzT292cHJLSlBmRnpiUUxpNmFOVE4tY25mLUhZZ1JEUlU4VVZUU00tQ3dmVHVyRFpJbDFvX2Nibi1fNlczaTR2dTlfUXR4SlAxNk1fcTJUV1lBT0JVRTVaZGRxOVNodXczTDJpU3ZQWlV5VlRKSml1aWtab1VwWUszYVVQeWg1S2U0dVFMazFOYjl3YnVFbUVxNFhtaU1fM3p0Y3ZmQzZTNWJLZkpOSmZjZ3VoTFlWaFYzM09sQw?oc=5",
-        "source": "TV9 Telugu",
-        "published": "Tue, 29 Dec 2026 08:41:31 GMT"
+        "title": "జిల్లా కోర్టుల్లో భారీగా జాబ్స్.. 2,060 ప్రభుత్వ ఉద్యోగాలకు నోటిఫికేషన్ - Oneindia Telugu",
+        "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdzczbzlqcHB3TkZsTE5nMGFSMEhkYWRhV1poQVJqempTTXhzM21hM1FyYnNtV0FZbmVISGVGQ21ZYlA3bnQ0OXNtUGxiTklCamE0LXczQjFoMjU3MnctSWFEZWlGZ1VuUnJxOWc4dEV5eVBVaGlNQ012X2lQd1lSblg0VEcweFJaSDIzb0h0U3JyS3VVMlZCRGl6dkVQbDJ0MDdSZDZJdXZCTXEyZkZRVWNmSmpPS3h4MV9uMUpoVXRIQjRPLWVqemZmaXdkXzlteFliZkNnMzVtalJmTk90ZFYyQnlpWE9HdkhTVzVVUQ?oc=5",
+        "source": "Oneindia Telugu",
+        "published": "Thu, 31 Dec 2026 02:36:42 GMT"
+      },
+      {
+        "title": "హేమంత్‌ కాలును భద్రపరిచాం! - Andhrajyothy",
+        "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPLWpfa29vcmNBcDVKcWxSNk00V0hKWTNnRUFxR3h6NjNjVmpMVmo5LWtISURXWXN3dGlGNUc2NU1xWTJMSW1EYXhBXy1zQUVKSkdnZmo5ODBxc3ZLNmN4V19aTF81aGFWb0JVemZDU0M0NDRyRk8wRGtVa1JQMEVrbWJnNFFFNldEMEZRTGhsWTlZejZEX2NYYkxaYm5SRExmZHJLN1c2NUg5dGRic09Pb1hlZ1RwVzNqdU9OSHJPOHR5M2hiSkVtYjhmak1YV21FdS1qOGxTTXFDUQ?oc=5",
+        "source": "Andhrajyothy",
+        "published": "Thu, 31 Dec 2026 01:00:07 GMT"
       }
     ]
   }
